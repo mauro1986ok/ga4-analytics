@@ -275,33 +275,33 @@
     }
   ],
   "last_run_snapshot": {
-    "captured_at": "2026-12-04",
-    "quality_score_weighted_avg": 3.3,
+    "captured_at": "2026-12-12",
+    "quality_score_weighted_avg": 3.48,
     "quality_score_critical_count": 13,
-    "google_ads_30d_sessions": 297,
-    "google_ads_30d_eng_rate": 58.6,
-    "meta_ads_30d_sessions": 2978,
+    "google_ads_30d_sessions": 291,
+    "google_ads_30d_eng_rate": 57.4,
+    "meta_ads_30d_sessions": 2251,
     "meta_ads_30d_eng_rate": 7.2,
-    "organic_30d_sessions": 90,
-    "ads_cost_90d": 554.38,
-    "hablemos_views_90d": 145,
-    "hablemos_conversions_90d": 145,
-    "hablemos_direct_reset_pct": 53.8,
+    "organic_30d_sessions": 94,
+    "ads_cost_90d": 568.8,
+    "hablemos_views_90d": 155,
+    "hablemos_conversions_90d": 155,
+    "hablemos_direct_reset_pct": 51.0,
     "landings_30d": {
       "Habilitaciones y Permisos": {
-        "sessions": 2901,
-        "avg_duration_sec": 12.0,
-        "eng_rate": 9.3
+        "sessions": 2080,
+        "avg_duration_sec": 9.1,
+        "eng_rate": 8.9
       },
       "Huella de Carbono": {
-        "sessions": 143,
-        "avg_duration_sec": 105.3,
-        "eng_rate": 65.7
+        "sessions": 136,
+        "avg_duration_sec": 96.0,
+        "eng_rate": 64.0
       },
       "Sustentabilidad": {
-        "sessions": 89,
-        "avg_duration_sec": 68.9,
-        "eng_rate": 31.5
+        "sessions": 145,
+        "avg_duration_sec": 49.4,
+        "eng_rate": 33.1
       }
     }
   }
