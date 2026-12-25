@@ -1,109 +1,115 @@
 {
-  "generated_at": "18/12/2026 17:12",
+  "generated_at": "25/12/2026 18:10",
   "property_id": "291106508",
   "google_ads_customer_id": "3686832552",
   "data_7d": {
     "label": "Últimos 7 Días",
     "segments": {
       "Google Ads": {
-        "users": 95,
-        "sessions": 111,
-        "engagement_rate": 54.95495495495496,
-        "avg_duration": 85.56487959459459,
-        "pages_per_session": 1.2612612612612613,
-        "key_events": 1,
+        "users": 84,
+        "sessions": 93,
+        "engagement_rate": 47.31182795698925,
+        "avg_duration": 69.07022658064515,
+        "pages_per_session": 1.3010752688172043,
+        "key_events": 3,
         "top_sources": {
           "google / cpc": {
-            "sessions": 109,
-            "avg_duration": 86.7396236880734,
-            "engagement_rate": 55.04587155963303,
-            "key_events": 1
+            "sessions": 84,
+            "avg_duration": 76.31658732142857,
+            "engagement_rate": 51.19047619047619,
+            "key_events": 3
+          },
+          "adwords / ppc": {
+            "sessions": 8,
+            "avg_duration": 0.0,
+            "engagement_rate": 0.0,
+            "key_events": 0
           },
           "(data not available)": {
-            "sessions": 2,
-            "avg_duration": 21.5413265,
-            "engagement_rate": 50.0,
+            "sessions": 1,
+            "avg_duration": 12.937737,
+            "engagement_rate": 100.0,
             "key_events": 0
           }
         }
       },
       "Meta Ads (IG/FB/AN)": {
-        "users": 112,
-        "sessions": 119,
-        "engagement_rate": 20.168067226890756,
-        "avg_duration": 44.70589275630252,
-        "pages_per_session": 1.1176470588235294,
-        "key_events": 3,
+        "users": 11,
+        "sessions": 15,
+        "engagement_rate": 53.333333333333336,
+        "avg_duration": 32.89598593333333,
+        "pages_per_session": 1.0666666666666667,
+        "key_events": 4,
         "top_sources": {
           "meta / paid_social": {
-            "sessions": 114,
-            "avg_duration": 46.66667752631579,
-            "engagement_rate": 21.052631578947366,
-            "key_events": 3
-          },
-          "m.facebook.com / referral": {
-            "sessions": 5,
-            "avg_duration": 0.0,
-            "engagement_rate": 0.0,
-            "key_events": 0
+            "sessions": 15,
+            "avg_duration": 32.89598593333333,
+            "engagement_rate": 53.333333333333336,
+            "key_events": 4
           }
         }
       },
       "Google Orgánico": {
-        "users": 25,
-        "sessions": 36,
-        "engagement_rate": 55.55555555555556,
-        "avg_duration": 134.15807925000001,
-        "pages_per_session": 1.1111111111111112,
-        "key_events": 3,
+        "users": 34,
+        "sessions": 48,
+        "engagement_rate": 62.5,
+        "avg_duration": 205.12569958333333,
+        "pages_per_session": 1.8333333333333333,
+        "key_events": 2,
         "top_sources": {
           "google / organic": {
-            "sessions": 36,
-            "avg_duration": 134.15807925000001,
-            "engagement_rate": 55.55555555555556,
-            "key_events": 3
+            "sessions": 48,
+            "avg_duration": 205.12569958333333,
+            "engagement_rate": 62.5,
+            "key_events": 2
           }
         }
       },
       "Directo": {
-        "users": 144,
-        "sessions": 153,
-        "engagement_rate": 12.418300653594772,
-        "avg_duration": 17.421092444444444,
-        "pages_per_session": 1.0392156862745099,
-        "key_events": 3,
+        "users": 138,
+        "sessions": 140,
+        "engagement_rate": 16.428571428571427,
+        "avg_duration": 18.83816867857143,
+        "pages_per_session": 1.1,
+        "key_events": 0,
         "top_sources": {
           "(direct) / (none)": {
-            "sessions": 153,
-            "avg_duration": 17.421092444444444,
-            "engagement_rate": 12.418300653594772,
-            "key_events": 3
+            "sessions": 140,
+            "avg_duration": 18.83816867857143,
+            "engagement_rate": 16.428571428571427,
+            "key_events": 0
           }
         }
       },
       "IA & Otros": {
-        "users": 6,
-        "sessions": 7,
-        "engagement_rate": 57.14285714285714,
-        "avg_duration": 66.21819328571428,
-        "pages_per_session": 1.0,
+        "users": 9,
+        "sessions": 12,
+        "engagement_rate": 41.66666666666667,
+        "avg_duration": 126.91442066666667,
+        "pages_per_session": 1.25,
         "key_events": 1,
         "top_sources": {
           "bing / organic": {
-            "sessions": 3,
-            "avg_duration": 91.91705999999999,
-            "engagement_rate": 100.0,
-            "key_events": 1
-          },
-          "(not set)": {
-            "sessions": 2,
+            "sessions": 4,
             "avg_duration": 0.0,
             "engagement_rate": 0.0,
             "key_events": 0
           },
+          "ig / social": {
+            "sessions": 2,
+            "avg_duration": 518.9202175,
+            "engagement_rate": 100.0,
+            "key_events": 0
+          },
+          "linkedin.com / referral": {
+            "sessions": 2,
+            "avg_duration": 55.375844,
+            "engagement_rate": 100.0,
+            "key_events": 1
+          },
           "integrations.funnels.top / referral": {
             "sessions": 2,
-            "avg_duration": 93.8880865,
+            "avg_duration": 187.1904625,
             "engagement_rate": 50.0,
             "key_events": 0
           }
@@ -113,164 +119,164 @@
   },
   "wow_deltas": {
     "Google Ads": {
-      "sessions_delta": "+82%",
-      "duration_delta": "+26%",
-      "engagement_delta": "+2%",
-      "prev_sessions": 61
+      "sessions_delta": "-16%",
+      "duration_delta": "-19%",
+      "engagement_delta": "-14%",
+      "prev_sessions": 111
     },
     "Meta Ads (IG/FB/AN)": {
-      "sessions_delta": "+89%",
-      "duration_delta": "+222%",
-      "engagement_delta": "-39%",
-      "prev_sessions": 63
+      "sessions_delta": "-87%",
+      "duration_delta": "-26%",
+      "engagement_delta": "+164%",
+      "prev_sessions": 119
     },
     "Google Orgánico": {
-      "sessions_delta": "+38%",
-      "duration_delta": "-68%",
-      "engagement_delta": "-20%",
-      "prev_sessions": 26
+      "sessions_delta": "+33%",
+      "duration_delta": "+53%",
+      "engagement_delta": "+12%",
+      "prev_sessions": 36
     },
     "Directo": {
-      "sessions_delta": "+9%",
-      "duration_delta": "-37%",
-      "engagement_delta": "-17%",
-      "prev_sessions": 140
+      "sessions_delta": "-8%",
+      "duration_delta": "+8%",
+      "engagement_delta": "+32%",
+      "prev_sessions": 153
     },
     "IA & Otros": {
-      "sessions_delta": "+75%",
-      "duration_delta": "+132%",
-      "engagement_delta": "+129%",
-      "prev_sessions": 4
+      "sessions_delta": "+71%",
+      "duration_delta": "+92%",
+      "engagement_delta": "-27%",
+      "prev_sessions": 7
     }
   },
   "data_30d": {
     "label": "Últimos 30 Días",
     "segments": {
       "Google Ads": {
-        "users": 288,
-        "sessions": 314,
-        "engagement_rate": 55.09554140127387,
-        "avg_duration": 80.60671970382165,
-        "pages_per_session": 1.3821656050955413,
-        "key_events": 2,
+        "users": 319,
+        "sessions": 350,
+        "engagement_rate": 52.28571428571429,
+        "avg_duration": 73.20972796285713,
+        "pages_per_session": 1.3628571428571428,
+        "key_events": 5,
         "top_sources": {
           "google / cpc": {
-            "sessions": 299,
-            "avg_duration": 84.50644593311037,
-            "engagement_rate": 57.52508361204013,
-            "key_events": 2
+            "sessions": 326,
+            "avg_duration": 78.42755949999999,
+            "engagement_rate": 55.52147239263804,
+            "key_events": 5
           },
           "adwords / ppc": {
-            "sessions": 12,
+            "sessions": 20,
             "avg_duration": 0.0,
             "engagement_rate": 0.0,
             "key_events": 0
           },
           "(data not available)": {
-            "sessions": 3,
-            "avg_duration": 14.360884333333333,
-            "engagement_rate": 33.33333333333333,
+            "sessions": 4,
+            "avg_duration": 14.0050975,
+            "engagement_rate": 50.0,
             "key_events": 0
           }
         }
       },
       "Meta Ads (IG/FB/AN)": {
-        "users": 1703,
-        "sessions": 1741,
-        "engagement_rate": 7.926479035037334,
-        "avg_duration": 7.916104516369901,
-        "pages_per_session": 1.0580126364158529,
-        "key_events": 9,
+        "users": 768,
+        "sessions": 792,
+        "engagement_rate": 11.363636363636363,
+        "avg_duration": 13.89725238131313,
+        "pages_per_session": 1.0505050505050506,
+        "key_events": 10,
         "top_sources": {
           "ig / paid": {
-            "sessions": 1094,
-            "avg_duration": 1.9145175950639854,
-            "engagement_rate": 2.46800731261426,
-            "key_events": 0
-          },
-          "fb / paid": {
-            "sessions": 332,
-            "avg_duration": 2.6113334668674697,
-            "engagement_rate": 10.843373493975903,
+            "sessions": 455,
+            "avg_duration": 3.397842092307692,
+            "engagement_rate": 1.5384615384615385,
             "key_events": 0
           },
           "meta / paid_social": {
-            "sessions": 264,
-            "avg_duration": 33.221476625,
-            "engagement_rate": 25.757575757575758,
-            "key_events": 6
+            "sessions": 279,
+            "avg_duration": 33.20397712544803,
+            "engagement_rate": 27.24014336917563,
+            "key_events": 10
+          },
+          "fb / paid": {
+            "sessions": 30,
+            "avg_duration": 2.1172598333333332,
+            "engagement_rate": 6.666666666666667,
+            "key_events": 0
           },
           "m.facebook.com / referral": {
-            "sessions": 22,
-            "avg_duration": 4.279733272727273,
-            "engagement_rate": 13.636363636363635,
+            "sessions": 19,
+            "avg_duration": 4.955480631578948,
+            "engagement_rate": 15.789473684210526,
             "key_events": 0
           }
         }
       },
       "Google Orgánico": {
-        "users": 74,
-        "sessions": 106,
-        "engagement_rate": 66.0377358490566,
-        "avg_duration": 303.1666430471698,
-        "pages_per_session": 2.5849056603773586,
-        "key_events": 20,
+        "users": 95,
+        "sessions": 138,
+        "engagement_rate": 63.04347826086957,
+        "avg_duration": 259.01316547826093,
+        "pages_per_session": 2.4855072463768115,
+        "key_events": 21,
         "top_sources": {
           "google / organic": {
-            "sessions": 106,
-            "avg_duration": 303.1666430471698,
-            "engagement_rate": 66.0377358490566,
-            "key_events": 20
+            "sessions": 138,
+            "avg_duration": 259.01316547826093,
+            "engagement_rate": 63.04347826086957,
+            "key_events": 21
           }
         }
       },
       "Directo": {
-        "users": 511,
-        "sessions": 529,
-        "engagement_rate": 15.311909262759924,
-        "avg_duration": 17.989624423440453,
-        "pages_per_session": 1.0623818525519848,
-        "key_events": 8,
+        "users": 583,
+        "sessions": 603,
+        "engagement_rate": 15.091210613598674,
+        "avg_duration": 16.54168447761194,
+        "pages_per_session": 1.0729684908789385,
+        "key_events": 6,
         "top_sources": {
           "(direct) / (none)": {
-            "sessions": 529,
-            "avg_duration": 17.989624423440453,
-            "engagement_rate": 15.311909262759924,
-            "key_events": 8
+            "sessions": 603,
+            "avg_duration": 16.54168447761194,
+            "engagement_rate": 15.091210613598674,
+            "key_events": 6
           }
         }
       },
       "IA & Otros": {
-        "users": 27,
-        "sessions": 44,
-        "engagement_rate": 47.72727272727273,
-        "avg_duration": 144.09401361363635,
-        "pages_per_session": 1.4318181818181819,
-        "key_events": 3,
+        "users": 29,
+        "sessions": 45,
+        "engagement_rate": 46.666666666666664,
+        "avg_duration": 133.21022611111113,
+        "pages_per_session": 1.4444444444444444,
+        "key_events": 4,
         "top_sources": {
           "bing / organic": {
-            "sessions": 14,
-            "avg_duration": 56.62035514285714,
-            "engagement_rate": 64.28571428571429,
+            "sessions": 13,
+            "avg_duration": 46.17845076923077,
+            "engagement_rate": 53.84615384615385,
             "key_events": 1
           },
-          "localhost:8080 / referral": {
-            "sessions": 10,
-            "avg_duration": 349.1272709,
-            "engagement_rate": 40.0,
-            "key_events": 0
-          },
-          "integrations.funnels.top / referral": {
-            "sessions": 6,
-            "avg_duration": 224.67663033333335,
-            "engagement_rate": 50.0,
-            "key_events": 0
-          },
           "ig / social": {
-            "sessions": 5,
-            "avg_duration": 23.645212,
-            "engagement_rate": 60.0,
+            "sessions": 7,
+            "avg_duration": 165.15235642857144,
+            "engagement_rate": 71.42857142857143,
             "key_events": 2
+          },
+          "localhost:8080 / referral": {
+            "sessions": 7,
+            "avg_duration": 498.7532441428571,
+            "engagement_rate": 57.14285714285714,
+            "key_events": 0
+          },
+          "(not set)": {
+            "sessions": 6,
+            "avg_duration": 0.0,
+            "engagement_rate": 0.0,
+            "key_events": 0
           }
         }
       }
@@ -280,40 +286,40 @@
     "label": "Últimos 90 Días",
     "segments": {
       "Google Ads": {
-        "users": 843,
-        "sessions": 939,
-        "engagement_rate": 59.850905218317365,
-        "avg_duration": 95.12872833759317,
-        "pages_per_session": 1.3525026624068157,
-        "key_events": 4,
+        "users": 866,
+        "sessions": 962,
+        "engagement_rate": 58.62785862785863,
+        "avg_duration": 88.73872306444906,
+        "pages_per_session": 1.3482328482328483,
+        "key_events": 7,
         "top_sources": {
           "google / cpc": {
-            "sessions": 904,
-            "avg_duration": 98.24686722013274,
-            "engagement_rate": 61.283185840707965,
-            "key_events": 3
+            "sessions": 918,
+            "avg_duration": 92.42157506427016,
+            "engagement_rate": 60.45751633986928,
+            "key_events": 6
           },
           "adwords / ppc": {
-            "sessions": 21,
+            "sessions": 29,
             "avg_duration": 0.0,
             "engagement_rate": 0.0,
             "key_events": 0
           },
           "(data not available)": {
-            "sessions": 14,
-            "avg_duration": 36.47913871428572,
-            "engagement_rate": 57.14285714285714,
+            "sessions": 15,
+            "avg_duration": 34.909711933333334,
+            "engagement_rate": 60.0,
             "key_events": 1
           }
         }
       },
       "Meta Ads (IG/FB/AN)": {
-        "users": 8884,
-        "sessions": 10328,
-        "engagement_rate": 14.852827265685514,
-        "avg_duration": 84.91947846243224,
-        "pages_per_session": 1.2137877614252517,
-        "key_events": 12,
+        "users": 8844,
+        "sessions": 10287,
+        "engagement_rate": 14.834256829007487,
+        "avg_duration": 84.81484558530184,
+        "pages_per_session": 1.2094877029260231,
+        "key_events": 16,
         "top_sources": {
           "ig / paid": {
             "sessions": 4723,
@@ -322,69 +328,69 @@
             "key_events": 0
           },
           "an / paid": {
-            "sessions": 3707,
-            "avg_duration": 226.27267803075264,
-            "engagement_rate": 30.995414081467494,
+            "sessions": 3658,
+            "avg_duration": 227.95865697484965,
+            "engagement_rate": 31.082558775287044,
             "key_events": 0
           },
           "fb / paid": {
-            "sessions": 1488,
-            "avg_duration": 9.46858745766129,
-            "engagement_rate": 12.163978494623656,
+            "sessions": 1485,
+            "avg_duration": 9.46880691919192,
+            "engagement_rate": 12.121212121212121,
             "key_events": 0
           },
           "meta / paid_social": {
-            "sessions": 264,
-            "avg_duration": 33.221476625,
-            "engagement_rate": 25.757575757575758,
-            "key_events": 6
+            "sessions": 279,
+            "avg_duration": 33.20397712544803,
+            "engagement_rate": 27.24014336917563,
+            "key_events": 10
           }
         }
       },
       "Google Orgánico": {
-        "users": 247,
-        "sessions": 338,
-        "engagement_rate": 61.834319526627226,
-        "avg_duration": 245.99574846745563,
-        "pages_per_session": 1.7781065088757397,
-        "key_events": 34,
+        "users": 254,
+        "sessions": 345,
+        "engagement_rate": 62.02898550724638,
+        "avg_duration": 246.74181590724638,
+        "pages_per_session": 1.8028985507246378,
+        "key_events": 30,
         "top_sources": {
           "google / organic": {
-            "sessions": 338,
-            "avg_duration": 245.99574846745563,
-            "engagement_rate": 61.834319526627226,
-            "key_events": 34
+            "sessions": 345,
+            "avg_duration": 246.74181590724638,
+            "engagement_rate": 62.02898550724638,
+            "key_events": 30
           }
         }
       },
       "Directo": {
-        "users": 1015,
-        "sessions": 1065,
-        "engagement_rate": 24.507042253521128,
-        "avg_duration": 41.28333981596244,
-        "pages_per_session": 1.2187793427230047,
-        "key_events": 105,
+        "users": 1071,
+        "sessions": 1115,
+        "engagement_rate": 23.40807174887892,
+        "avg_duration": 33.46668454080717,
+        "pages_per_session": 1.2062780269058295,
+        "key_events": 96,
         "top_sources": {
           "(direct) / (none)": {
-            "sessions": 1065,
-            "avg_duration": 41.28333981596244,
-            "engagement_rate": 24.507042253521128,
-            "key_events": 105
+            "sessions": 1115,
+            "avg_duration": 33.46668454080717,
+            "engagement_rate": 23.40807174887892,
+            "key_events": 96
           }
         }
       },
       "IA & Otros": {
-        "users": 66,
-        "sessions": 94,
-        "engagement_rate": 47.87234042553192,
-        "avg_duration": 163.19479877659575,
-        "pages_per_session": 1.4361702127659575,
+        "users": 70,
+        "sessions": 102,
+        "engagement_rate": 48.03921568627451,
+        "avg_duration": 164.86776895098043,
+        "pages_per_session": 1.4313725490196079,
         "key_events": 7,
         "top_sources": {
           "bing / organic": {
-            "sessions": 27,
-            "avg_duration": 104.53086014814815,
-            "engagement_rate": 70.37037037037037,
+            "sessions": 30,
+            "avg_duration": 93.77944816666667,
+            "engagement_rate": 63.33333333333333,
             "key_events": 2
           },
           "localhost:8080 / referral": {
@@ -394,15 +400,15 @@
             "key_events": 0
           },
           "(not set)": {
-            "sessions": 12,
-            "avg_duration": 52.70876891666666,
+            "sessions": 13,
+            "avg_duration": 48.65424823076923,
             "engagement_rate": 0.0,
             "key_events": 0
           },
           "integrations.funnels.top / referral": {
-            "sessions": 9,
-            "avg_duration": 412.7612065555556,
-            "engagement_rate": 55.55555555555556,
+            "sessions": 11,
+            "avg_duration": 371.74834400000003,
+            "engagement_rate": 54.54545454545454,
             "key_events": 0
           }
         }
@@ -413,77 +419,77 @@
     {
       "campaign": "CAMPAÑA-UNI-HUELLA-EXT.AR #2",
       "ad_group": "Grupo Huella",
-      "impressions": 9415,
-      "clicks": 456,
-      "ctr_pct": 4.84,
-      "sessions": 389,
-      "click_retention_pct": 85.3,
-      "cost": 235.92,
-      "cpc": 0.52,
-      "cost_per_engaged_session": 0.93,
-      "engagement_rate": 65.6,
-      "avg_duration": 87.39867470951157,
+      "impressions": 8408,
+      "clicks": 444,
+      "ctr_pct": 5.28,
+      "sessions": 378,
+      "click_retention_pct": 85.1,
+      "cost": 235.33,
+      "cpc": 0.53,
+      "cost_per_engaged_session": 0.95,
+      "engagement_rate": 65.9,
+      "avg_duration": 84.12123320634922,
       "key_events": 0
     },
     {
       "campaign": "CAMPAÑA-UNI-HAB.AR",
       "ad_group": "Consultoría - Habilitaciones",
-      "impressions": 7456,
-      "clicks": 259,
-      "ctr_pct": 3.47,
-      "sessions": 221,
-      "click_retention_pct": 85.3,
-      "cost": 164.9,
+      "impressions": 7612,
+      "clicks": 272,
+      "ctr_pct": 3.57,
+      "sessions": 231,
+      "click_retention_pct": 84.9,
+      "cost": 175.04,
       "cpc": 0.64,
-      "cost_per_engaged_session": 1.09,
-      "engagement_rate": 68.3,
-      "avg_duration": 141.94672233484164,
-      "key_events": 2
+      "cost_per_engaged_session": 1.14,
+      "engagement_rate": 66.2,
+      "avg_duration": 133.7656784069264,
+      "key_events": 4
     },
     {
       "campaign": "CAMPAÑA-UNI-HAB.AR",
       "ad_group": "Ingenieria / Gestión",
-      "impressions": 8676,
-      "clicks": 270,
-      "ctr_pct": 3.11,
-      "sessions": 211,
-      "click_retention_pct": 78.1,
-      "cost": 154.0,
-      "cpc": 0.57,
-      "cost_per_engaged_session": 1.24,
-      "engagement_rate": 58.8,
-      "avg_duration": 91.90784248341232,
+      "impressions": 8236,
+      "clicks": 258,
+      "ctr_pct": 3.13,
+      "sessions": 198,
+      "click_retention_pct": 76.7,
+      "cost": 144.83,
+      "cpc": 0.56,
+      "cost_per_engaged_session": 1.26,
+      "engagement_rate": 58.1,
+      "avg_duration": 76.03081336363637,
       "key_events": 0
     },
     {
       "campaign": "SEARCH-AR-AERMOD-EMISIONES",
       "ad_group": "Normativa y Permisos Emisiones Gaseosas",
-      "impressions": 978,
-      "clicks": 44,
-      "ctr_pct": 4.5,
-      "sessions": 37,
-      "click_retention_pct": 84.1,
-      "cost": 23.65,
+      "impressions": 1560,
+      "clicks": 57,
+      "ctr_pct": 3.65,
+      "sessions": 50,
+      "click_retention_pct": 87.7,
+      "cost": 30.71,
       "cpc": 0.54,
-      "cost_per_engaged_session": 1.18,
-      "engagement_rate": 54.1,
-      "avg_duration": 92.8761485945946,
+      "cost_per_engaged_session": 1.23,
+      "engagement_rate": 50.0,
+      "avg_duration": 76.45969772,
       "key_events": 1
     },
     {
       "campaign": "SEARCH-AR-AERMOD-EMISIONES",
       "ad_group": "Modelización y Software",
-      "impressions": 121,
-      "clicks": 4,
-      "ctr_pct": 3.31,
-      "sessions": 6,
-      "click_retention_pct": 150.0,
-      "cost": 2.13,
-      "cpc": 0.53,
-      "cost_per_engaged_session": 0.53,
-      "engagement_rate": 66.7,
-      "avg_duration": 102.9809345,
-      "key_events": 0
+      "impressions": 377,
+      "clicks": 18,
+      "ctr_pct": 4.77,
+      "sessions": 19,
+      "click_retention_pct": 105.6,
+      "cost": 9.28,
+      "cpc": 0.52,
+      "cost_per_engaged_session": 0.77,
+      "engagement_rate": 63.2,
+      "avg_duration": 172.01169015789472,
+      "key_events": 1
     },
     {
       "campaign": "CAMPAÑA-UNI-HUELLA-EXT.AR #2",
@@ -505,105 +511,129 @@
     {
       "ad_group": "Ingenieria / Gestión",
       "keyword": "gestión medioambiental",
-      "impressions": 3657,
-      "clicks": 115,
-      "ctr_pct": 3.14,
-      "cost": 66.24,
-      "cpc": 0.58,
-      "sessions": 77,
-      "avg_duration": 71.6,
-      "engagement_rate": 58.4
+      "impressions": 3690,
+      "clicks": 122,
+      "ctr_pct": 3.31,
+      "cost": 68.44,
+      "cpc": 0.56,
+      "sessions": 82,
+      "avg_duration": 59.7,
+      "engagement_rate": 54.9
     },
     {
       "ad_group": "Grupo Huella",
       "keyword": "la huella de carbono",
-      "impressions": 2334,
-      "clicks": 53,
-      "ctr_pct": 2.27,
-      "cost": 20.36,
-      "cpc": 0.38,
-      "sessions": 42,
-      "avg_duration": 80.2,
-      "engagement_rate": 69.0
+      "impressions": 1887,
+      "clicks": 44,
+      "ctr_pct": 2.33,
+      "cost": 18.37,
+      "cpc": 0.42,
+      "sessions": 33,
+      "avg_duration": 89.7,
+      "engagement_rate": 75.8
     },
     {
       "ad_group": "Grupo Huella",
       "keyword": "tu huella de carbono",
-      "impressions": 2137,
-      "clicks": 58,
-      "ctr_pct": 2.71,
-      "cost": 20.72,
-      "cpc": 0.36,
-      "sessions": 44,
-      "avg_duration": 68.1,
-      "engagement_rate": 63.6
+      "impressions": 1858,
+      "clicks": 53,
+      "ctr_pct": 2.85,
+      "cost": 19.71,
+      "cpc": 0.37,
+      "sessions": 39,
+      "avg_duration": 67.8,
+      "engagement_rate": 66.7
     },
     {
       "ad_group": "Ingenieria / Gestión",
       "keyword": "gestión ambiental",
-      "impressions": 1844,
-      "clicks": 71,
-      "ctr_pct": 3.85,
-      "cost": 39.73,
-      "cpc": 0.56,
-      "sessions": 54,
-      "avg_duration": 94.5,
-      "engagement_rate": 61.1
+      "impressions": 1615,
+      "clicks": 61,
+      "ctr_pct": 3.78,
+      "cost": 30.4,
+      "cpc": 0.5,
+      "sessions": 48,
+      "avg_duration": 63.7,
+      "engagement_rate": 58.3
     },
     {
       "ad_group": "Ingenieria / Gestión",
       "keyword": "informe de impacto ambiental",
-      "impressions": 1081,
-      "clicks": 17,
-      "ctr_pct": 1.57,
-      "cost": 11.21,
-      "cpc": 0.66,
-      "sessions": 18,
-      "avg_duration": 156.2,
-      "engagement_rate": 50.0
-    },
-    {
-      "ad_group": "Consultoría - Habilitaciones",
-      "keyword": "consultora medio ambiente",
-      "impressions": 976,
-      "clicks": 32,
-      "ctr_pct": 3.28,
-      "cost": 19.5,
-      "cpc": 0.61,
-      "sessions": 31,
-      "avg_duration": 94.2,
-      "engagement_rate": 74.2
+      "impressions": 1009,
+      "clicks": 15,
+      "ctr_pct": 1.49,
+      "cost": 10.07,
+      "cpc": 0.67,
+      "sessions": 13,
+      "avg_duration": 215.1,
+      "engagement_rate": 69.2
     },
     {
       "ad_group": "Consultoría - Habilitaciones",
       "keyword": "consultora de gestion ambiental",
-      "impressions": 896,
-      "clicks": 29,
-      "ctr_pct": 3.24,
-      "cost": 23.75,
-      "cpc": 0.82,
-      "sessions": 32,
-      "avg_duration": 192.5,
-      "engagement_rate": 59.4
+      "impressions": 960,
+      "clicks": 32,
+      "ctr_pct": 3.33,
+      "cost": 26.6,
+      "cpc": 0.83,
+      "sessions": 34,
+      "avg_duration": 182.4,
+      "engagement_rate": 58.8
+    },
+    {
+      "ad_group": "Consultoría - Habilitaciones",
+      "keyword": "consultora medio ambiente",
+      "impressions": 854,
+      "clicks": 31,
+      "ctr_pct": 3.63,
+      "cost": 19.18,
+      "cpc": 0.62,
+      "sessions": 31,
+      "avg_duration": 94.1,
+      "engagement_rate": 71.0
+    },
+    {
+      "ad_group": "Consultoría - Habilitaciones",
+      "keyword": "permisos ambientales",
+      "impressions": 788,
+      "clicks": 22,
+      "ctr_pct": 2.79,
+      "cost": 13.55,
+      "cpc": 0.62,
+      "sessions": 25,
+      "avg_duration": 68.5,
+      "engagement_rate": 56.0
     },
     {
       "ad_group": "Grupo Huella",
       "keyword": "reducir la huella de carbono",
-      "impressions": 871,
-      "clicks": 15,
-      "ctr_pct": 1.72,
-      "cost": 5.53,
+      "impressions": 784,
+      "clicks": 19,
+      "ctr_pct": 2.42,
+      "cost": 7.01,
       "cpc": 0.37,
-      "sessions": 11,
-      "avg_duration": 88.1,
-      "engagement_rate": 72.7
+      "sessions": 13,
+      "avg_duration": 74.6,
+      "engagement_rate": 69.2
+    },
+    {
+      "ad_group": "Grupo Huella",
+      "keyword": "medir huella de carbono",
+      "impressions": 780,
+      "clicks": 50,
+      "ctr_pct": 6.41,
+      "cost": 28.46,
+      "cpc": 0.57,
+      "sessions": 43,
+      "avg_duration": 81.2,
+      "engagement_rate": 67.4
     },
     {
       "ad_group": "Ingenieria / Gestión",
       "keyword": "certificado de aptitud ambiental",
-      "impressions": 818,
+      "impressions": 713,
       "clicks": 17,
-      "ctr_pct": 2.08,
+      "ctr_pct": 2.38,
       "cost": 17.83,
       "cpc": 1.05,
       "sessions": 12,
@@ -611,120 +641,96 @@
       "engagement_rate": 50.0
     },
     {
-      "ad_group": "Grupo Huella",
-      "keyword": "medir huella de carbono",
-      "impressions": 805,
-      "clicks": 49,
-      "ctr_pct": 6.09,
-      "cost": 27.92,
-      "cpc": 0.57,
-      "sessions": 42,
-      "avg_duration": 61.3,
-      "engagement_rate": 66.7
+      "ad_group": "Consultoría - Habilitaciones",
+      "keyword": "asesoría medioambiental",
+      "impressions": 710,
+      "clicks": 21,
+      "ctr_pct": 2.96,
+      "cost": 13.78,
+      "cpc": 0.66,
+      "sessions": 19,
+      "avg_duration": 182.4,
+      "engagement_rate": 68.4
     },
     {
       "ad_group": "Ingenieria / Gestión",
       "keyword": "ingeniero en ambiental",
-      "impressions": 774,
-      "clicks": 36,
-      "ctr_pct": 4.65,
-      "cost": 11.8,
-      "cpc": 0.33,
-      "sessions": 39,
-      "avg_duration": 120.4,
-      "engagement_rate": 59.0
-    },
-    {
-      "ad_group": "Consultoría - Habilitaciones",
-      "keyword": "permisos ambientales",
-      "impressions": 762,
-      "clicks": 22,
-      "ctr_pct": 2.89,
-      "cost": 13.42,
-      "cpc": 0.61,
-      "sessions": 25,
-      "avg_duration": 70.3,
-      "engagement_rate": 60.0
-    },
-    {
-      "ad_group": "Consultoría - Habilitaciones",
-      "keyword": "asesoría medioambiental",
-      "impressions": 702,
-      "clicks": 22,
-      "ctr_pct": 3.13,
-      "cost": 14.13,
-      "cpc": 0.64,
-      "sessions": 19,
-      "avg_duration": 184.7,
-      "engagement_rate": 68.4
-    },
-    {
-      "ad_group": "Grupo Huella",
-      "keyword": "calcula tu huella de carbono",
-      "impressions": 588,
-      "clicks": 41,
-      "ctr_pct": 6.97,
-      "cost": 19.73,
-      "cpc": 0.48,
-      "sessions": 40,
-      "avg_duration": 104.2,
-      "engagement_rate": 67.5
+      "impressions": 707,
+      "clicks": 30,
+      "ctr_pct": 4.24,
+      "cost": 11.09,
+      "cpc": 0.37,
+      "sessions": 32,
+      "avg_duration": 100.4,
+      "engagement_rate": 59.4
     },
     {
       "ad_group": "Consultoría - Habilitaciones",
       "keyword": "gestoria medioambiental",
-      "impressions": 586,
-      "clicks": 22,
-      "ctr_pct": 3.75,
-      "cost": 17.67,
-      "cpc": 0.8,
-      "sessions": 14,
-      "avg_duration": 268.6,
-      "engagement_rate": 85.7
-    },
-    {
-      "ad_group": "Grupo Huella",
-      "keyword": "calcular huella de carbono",
-      "impressions": 549,
-      "clicks": 47,
-      "ctr_pct": 8.56,
-      "cost": 18.7,
-      "cpc": 0.4,
-      "sessions": 43,
-      "avg_duration": 76.8,
-      "engagement_rate": 65.1
-    },
-    {
-      "ad_group": "Consultoría - Habilitaciones",
-      "keyword": "consultoras de medio ambiente",
-      "impressions": 539,
-      "clicks": 23,
-      "ctr_pct": 4.27,
-      "cost": 14.16,
-      "cpc": 0.62,
-      "sessions": 19,
-      "avg_duration": 41.1,
-      "engagement_rate": 68.4
+      "impressions": 618,
+      "clicks": 27,
+      "ctr_pct": 4.37,
+      "cost": 19.07,
+      "cpc": 0.71,
+      "sessions": 17,
+      "avg_duration": 225.3,
+      "engagement_rate": 82.4
     },
     {
       "ad_group": "Grupo Huella",
       "keyword": "mide tu huella de carbono",
+      "impressions": 578,
+      "clicks": 50,
+      "ctr_pct": 8.65,
+      "cost": 32.22,
+      "cpc": 0.64,
+      "sessions": 43,
+      "avg_duration": 130.8,
+      "engagement_rate": 76.7
+    },
+    {
+      "ad_group": "Consultoría - Habilitaciones",
+      "keyword": "consultoras de medio ambiente",
+      "impressions": 509,
+      "clicks": 21,
+      "ctr_pct": 4.13,
+      "cost": 12.82,
+      "cpc": 0.61,
+      "sessions": 20,
+      "avg_duration": 34.9,
+      "engagement_rate": 65.0
+    },
+    {
+      "ad_group": "Grupo Huella",
+      "keyword": "calcula tu huella de carbono",
       "impressions": 503,
-      "clicks": 43,
-      "ctr_pct": 8.55,
-      "cost": 28.76,
-      "cpc": 0.67,
-      "sessions": 37,
-      "avg_duration": 145.6,
-      "engagement_rate": 78.4
+      "clicks": 36,
+      "ctr_pct": 7.16,
+      "cost": 17.56,
+      "cpc": 0.49,
+      "sessions": 35,
+      "avg_duration": 72.5,
+      "engagement_rate": 68.6
+    },
+    {
+      "ad_group": "Grupo Huella",
+      "keyword": "calcular huella de carbono",
+      "impressions": 483,
+      "clicks": 45,
+      "ctr_pct": 9.32,
+      "cost": 17.25,
+      "cpc": 0.38,
+      "sessions": 41,
+      "avg_duration": 58.4,
+      "engagement_rate": 65.9
     },
     {
       "ad_group": "Consultoría - Habilitaciones",
       "keyword": "empresas de asesoria ambiental",
-      "impressions": 489,
+      "impressions": 475,
       "clicks": 15,
-      "ctr_pct": 3.07,
-      "cost": 10.23,
+      "ctr_pct": 3.16,
+      "cost": 10.22,
       "cpc": 0.68,
       "sessions": 7,
       "avg_duration": 72.7,
@@ -733,61 +739,61 @@
     {
       "ad_group": "Consultoría - Habilitaciones",
       "keyword": "servicios de consultoria ambiental",
-      "impressions": 467,
-      "clicks": 18,
-      "ctr_pct": 3.85,
-      "cost": 7.58,
-      "cpc": 0.42,
+      "impressions": 456,
+      "clicks": 17,
+      "ctr_pct": 3.73,
+      "cost": 6.64,
+      "cpc": 0.39,
       "sessions": 15,
-      "avg_duration": 59.1,
+      "avg_duration": 32.5,
       "engagement_rate": 73.3
     },
     {
       "ad_group": "Consultoría - Habilitaciones",
       "keyword": "consultor ambiental",
-      "impressions": 440,
+      "impressions": 452,
       "clicks": 13,
-      "ctr_pct": 2.95,
-      "cost": 9.47,
-      "cpc": 0.73,
+      "ctr_pct": 2.88,
+      "cost": 10.22,
+      "cpc": 0.79,
       "sessions": 5,
       "avg_duration": 163.5,
       "engagement_rate": 80.0
     },
     {
       "ad_group": "Consultoría - Habilitaciones",
-      "keyword": "asesoría ambiental",
-      "impressions": 435,
-      "clicks": 23,
-      "ctr_pct": 5.29,
-      "cost": 9.51,
-      "cpc": 0.41,
-      "sessions": 22,
-      "avg_duration": 82.0,
-      "engagement_rate": 59.1
-    },
-    {
-      "ad_group": "Consultoría - Habilitaciones",
       "keyword": "consultoria ambiental",
-      "impressions": 435,
-      "clicks": 12,
-      "ctr_pct": 2.76,
-      "cost": 8.47,
-      "cpc": 0.71,
+      "impressions": 446,
+      "clicks": 13,
+      "ctr_pct": 2.91,
+      "cost": 9.48,
+      "cpc": 0.73,
       "sessions": 8,
       "avg_duration": 138.8,
       "engagement_rate": 50.0
     },
     {
+      "ad_group": "Consultoría - Habilitaciones",
+      "keyword": "asesoría ambiental",
+      "impressions": 414,
+      "clicks": 22,
+      "ctr_pct": 5.31,
+      "cost": 9.15,
+      "cpc": 0.42,
+      "sessions": 21,
+      "avg_duration": 83.6,
+      "engagement_rate": 57.1
+    },
+    {
       "ad_group": "Grupo Huella",
-      "keyword": "huella de carbono calcular",
-      "impressions": 428,
-      "clicks": 69,
-      "ctr_pct": 16.12,
-      "cost": 32.73,
-      "cpc": 0.47,
-      "sessions": 54,
-      "avg_duration": 64.9,
+      "keyword": "huella de carbono empresas",
+      "impressions": 407,
+      "clicks": 27,
+      "ctr_pct": 6.63,
+      "cost": 28.48,
+      "cpc": 1.05,
+      "sessions": 24,
+      "avg_duration": 136.8,
       "engagement_rate": 66.7
     },
     {
@@ -796,7 +802,7 @@
       "impressions": 394,
       "clicks": 22,
       "ctr_pct": 5.58,
-      "cost": 11.52,
+      "cost": 11.51,
       "cpc": 0.52,
       "sessions": 16,
       "avg_duration": 60.1,
@@ -804,62 +810,62 @@
     },
     {
       "ad_group": "Grupo Huella",
-      "keyword": "huella de carbono empresas",
-      "impressions": 334,
-      "clicks": 21,
-      "ctr_pct": 6.29,
-      "cost": 23.63,
-      "cpc": 1.13,
-      "sessions": 18,
-      "avg_duration": 171.7,
-      "engagement_rate": 72.2
+      "keyword": "huella de carbono calcular",
+      "impressions": 377,
+      "clicks": 66,
+      "ctr_pct": 17.51,
+      "cost": 31.73,
+      "cpc": 0.48,
+      "sessions": 53,
+      "avg_duration": 65.1,
+      "engagement_rate": 66.0
     },
     {
       "ad_group": "Ingenieria / Gestión",
       "keyword": "ingenieria ambiental",
-      "impressions": 277,
-      "clicks": 7,
-      "ctr_pct": 2.53,
-      "cost": 4.69,
-      "cpc": 0.67,
-      "sessions": 5,
-      "avg_duration": 62.6,
-      "engagement_rate": 80.0
+      "impressions": 280,
+      "clicks": 9,
+      "ctr_pct": 3.21,
+      "cost": 5.5,
+      "cpc": 0.61,
+      "sessions": 7,
+      "avg_duration": 47.6,
+      "engagement_rate": 71.4
     },
     {
       "ad_group": "Consultoría - Habilitaciones",
       "keyword": "consultoria medio ambiente",
-      "impressions": 223,
-      "clicks": 8,
-      "ctr_pct": 3.59,
-      "cost": 5.44,
-      "cpc": 0.68,
-      "sessions": 5,
-      "avg_duration": 608.6,
+      "impressions": 272,
+      "clicks": 9,
+      "ctr_pct": 3.31,
+      "cost": 6.03,
+      "cpc": 0.67,
+      "sessions": 6,
+      "avg_duration": 509.2,
       "engagement_rate": 100.0
+    },
+    {
+      "ad_group": "Consultoría - Habilitaciones",
+      "keyword": "empresas de gestion ambiental",
+      "impressions": 238,
+      "clicks": 11,
+      "ctr_pct": 4.62,
+      "cost": 7.23,
+      "cpc": 0.66,
+      "sessions": 6,
+      "avg_duration": 59.3,
+      "engagement_rate": 50.0
     },
     {
       "ad_group": "Ingenieria / Gestión",
       "keyword": "ingenieria del ambiente",
-      "impressions": 216,
-      "clicks": 6,
-      "ctr_pct": 2.78,
-      "cost": 1.91,
-      "cpc": 0.32,
-      "sessions": 5,
-      "avg_duration": 73.2,
-      "engagement_rate": 80.0
-    },
-    {
-      "ad_group": "Consultoría - Habilitaciones",
-      "keyword": "consultoria medioambiental",
-      "impressions": 207,
-      "clicks": 3,
-      "ctr_pct": 1.45,
-      "cost": 0.71,
-      "cpc": 0.24,
+      "impressions": 212,
+      "clicks": 4,
+      "ctr_pct": 1.89,
+      "cost": 1.5,
+      "cpc": 0.37,
       "sessions": 4,
-      "avg_duration": 117.2,
+      "avg_duration": 42.2,
       "engagement_rate": 75.0
     }
   ],
@@ -868,37 +874,37 @@
       "ad_group": "Grupo Huella",
       "creative_id": "809591338682",
       "network": "Google search",
-      "impressions": 6908,
-      "clicks": 342,
-      "ctr_pct": 4.95,
-      "cost": 180.58,
-      "sessions": 296,
-      "avg_duration": 77.5,
-      "engagement_rate": 67.2
+      "impressions": 6422,
+      "clicks": 335,
+      "ctr_pct": 5.22,
+      "cost": 180.24,
+      "sessions": 292,
+      "avg_duration": 80.7,
+      "engagement_rate": 67.8
     },
     {
       "ad_group": "Consultoría - Habilitaciones",
       "creative_id": "824408151755",
       "network": "Google search",
-      "impressions": 5846,
-      "clicks": 202,
-      "ctr_pct": 3.46,
-      "cost": 124.47,
-      "sessions": 175,
-      "avg_duration": 151.1,
-      "engagement_rate": 70.3
+      "impressions": 5906,
+      "clicks": 209,
+      "ctr_pct": 3.54,
+      "cost": 126.52,
+      "sessions": 181,
+      "avg_duration": 143.9,
+      "engagement_rate": 69.1
     },
     {
       "ad_group": "Ingenieria / Gestión",
       "creative_id": "791550456360",
       "network": "Google search",
-      "impressions": 5735,
-      "clicks": 177,
-      "ctr_pct": 3.09,
-      "cost": 110.75,
-      "sessions": 140,
-      "avg_duration": 96.7,
-      "engagement_rate": 56.4
+      "impressions": 5161,
+      "clicks": 161,
+      "ctr_pct": 3.12,
+      "cost": 100.47,
+      "sessions": 123,
+      "avg_duration": 74.4,
+      "engagement_rate": 55.3
     },
     {
       "ad_group": "Grupo Huella",
@@ -913,40 +919,64 @@
       "engagement_rate": 65.7
     },
     {
-      "ad_group": "Consultoría - Habilitaciones",
-      "creative_id": "818187212112",
+      "ad_group": "Normativa y Permisos Emisiones Gaseosas",
+      "creative_id": "833626985239",
       "network": "Google search",
-      "impressions": 1224,
-      "clicks": 41,
-      "ctr_pct": 3.35,
-      "cost": 31.57,
-      "sessions": 36,
-      "avg_duration": 121.3,
-      "engagement_rate": 61.1
+      "impressions": 1535,
+      "clicks": 57,
+      "ctr_pct": 3.71,
+      "cost": 30.71,
+      "sessions": 50,
+      "avg_duration": 76.5,
+      "engagement_rate": 50.0
     },
     {
       "ad_group": "Ingenieria / Gestión",
       "creative_id": "818191502823",
       "network": "Google search",
-      "impressions": 1736,
-      "clicks": 75,
-      "ctr_pct": 4.32,
-      "cost": 29.05,
-      "sessions": 57,
-      "avg_duration": 93.6,
-      "engagement_rate": 61.4
+      "impressions": 1874,
+      "clicks": 78,
+      "ctr_pct": 4.16,
+      "cost": 30.14,
+      "sessions": 60,
+      "avg_duration": 89.7,
+      "engagement_rate": 61.7
     },
     {
-      "ad_group": "Normativa y Permisos Emisiones Gaseosas",
-      "creative_id": "833626985239",
+      "ad_group": "Consultoría - Habilitaciones",
+      "creative_id": "818187212112",
       "network": "Google search",
-      "impressions": 964,
-      "clicks": 44,
-      "ctr_pct": 4.56,
-      "cost": 23.65,
-      "sessions": 37,
-      "avg_duration": 92.9,
-      "engagement_rate": 54.1
+      "impressions": 980,
+      "clicks": 31,
+      "ctr_pct": 3.16,
+      "cost": 26.89,
+      "sessions": 31,
+      "avg_duration": 131.6,
+      "engagement_rate": 54.8
+    },
+    {
+      "ad_group": "Consultoría - Habilitaciones",
+      "creative_id": "834268421515",
+      "network": "Google search",
+      "impressions": 579,
+      "clicks": 22,
+      "ctr_pct": 3.8,
+      "cost": 19.39,
+      "sessions": 12,
+      "avg_duration": 59.9,
+      "engagement_rate": 66.7
+    },
+    {
+      "ad_group": "Grupo Huella",
+      "creative_id": "809591338682",
+      "network": "Search partners",
+      "impressions": 450,
+      "clicks": 29,
+      "ctr_pct": 6.44,
+      "cost": 16.39,
+      "sessions": 17,
+      "avg_duration": 51.1,
+      "engagement_rate": 41.2
     },
     {
       "ad_group": "Ingenieria / Gestión",
@@ -961,48 +991,24 @@
       "engagement_rate": 69.2
     },
     {
-      "ad_group": "Grupo Huella",
-      "creative_id": "809591338682",
-      "network": "Search partners",
-      "impressions": 455,
-      "clicks": 21,
-      "ctr_pct": 4.62,
-      "cost": 12.26,
-      "sessions": 13,
-      "avg_duration": 63.5,
-      "engagement_rate": 38.5
-    },
-    {
-      "ad_group": "Consultoría - Habilitaciones",
-      "creative_id": "834268421515",
+      "ad_group": "Modelización y Software",
+      "creative_id": "833626333834",
       "network": "Google search",
-      "impressions": 248,
-      "clicks": 5,
-      "ctr_pct": 2.02,
-      "cost": 6.61,
-      "sessions": 3,
-      "avg_duration": 171.8,
-      "engagement_rate": 100.0
-    },
-    {
-      "ad_group": "Grupo Huella",
-      "creative_id": "801631969635",
-      "network": "Google search",
-      "impressions": 471,
-      "clicks": 13,
-      "ctr_pct": 2.76,
-      "cost": 4.38,
-      "sessions": 11,
-      "avg_duration": 261.4,
-      "engagement_rate": 63.6
+      "impressions": 340,
+      "clicks": 16,
+      "ctr_pct": 4.71,
+      "cost": 8.68,
+      "sessions": 18,
+      "avg_duration": 179.9,
+      "engagement_rate": 61.1
     },
     {
       "ad_group": "Consultoría - Habilitaciones",
       "creative_id": "824408151755",
       "network": "Search partners",
-      "impressions": 111,
+      "impressions": 112,
       "clicks": 9,
-      "ctr_pct": 8.11,
+      "ctr_pct": 8.04,
       "cost": 2.21,
       "sessions": 7,
       "avg_duration": 6.9,
@@ -1011,14 +1017,14 @@
     {
       "ad_group": "Modelización y Software",
       "creative_id": "833626333834",
-      "network": "Google search",
-      "impressions": 104,
-      "clicks": 4,
-      "ctr_pct": 3.85,
-      "cost": 2.13,
-      "sessions": 6,
-      "avg_duration": 103.0,
-      "engagement_rate": 66.7
+      "network": "Search partners",
+      "impressions": 37,
+      "clicks": 2,
+      "ctr_pct": 5.41,
+      "cost": 0.59,
+      "sessions": 1,
+      "avg_duration": 30.2,
+      "engagement_rate": 100.0
     },
     {
       "ad_group": "Grupo Huella",
@@ -1034,11 +1040,23 @@
     },
     {
       "ad_group": "Ingenieria / Gestión",
+      "creative_id": "818191502823",
+      "network": "Search partners",
+      "impressions": 115,
+      "clicks": 2,
+      "ctr_pct": 1.74,
+      "cost": 0.06,
+      "sessions": 1,
+      "avg_duration": 0.0,
+      "engagement_rate": 0.0
+    },
+    {
+      "ad_group": "Ingenieria / Gestión",
       "creative_id": "791550456360",
       "network": "Search partners",
-      "impressions": 205,
+      "impressions": 193,
       "clicks": 1,
-      "ctr_pct": 0.49,
+      "ctr_pct": 0.52,
       "cost": 0.01,
       "sessions": 1,
       "avg_duration": 98.5,
@@ -1046,15 +1064,6 @@
     }
   ],
   "ads_keywords": [
-    {
-      "landing": "/aermod",
-      "query": "aqi",
-      "users": 1,
-      "sessions": 1,
-      "avg_duration": 966.311254,
-      "engagement_rate": 100.0,
-      "key_events": 0
-    },
     {
       "landing": "(not set)",
       "query": "consultora ambiental la plata",
@@ -1083,24 +1092,6 @@
       "key_events": 0
     },
     {
-      "landing": "/aermod",
-      "query": "analizador de calidad del aire",
-      "users": 1,
-      "sessions": 1,
-      "avg_duration": 499.686252,
-      "engagement_rate": 100.0,
-      "key_events": 0
-    },
-    {
-      "landing": "/habilitaciones-permisos",
-      "query": "gestión ambiental",
-      "users": 3,
-      "sessions": 3,
-      "avg_duration": 447.8086316666667,
-      "engagement_rate": 100.0,
-      "key_events": 0
-    },
-    {
       "landing": "/habilitaciones-permisos",
       "query": "consultora ambiental buenos aires",
       "users": 2,
@@ -1120,20 +1111,20 @@
     },
     {
       "landing": "/habilitaciones-permisos",
+      "query": "consultoras ambientales mendoza",
+      "users": 2,
+      "sessions": 2,
+      "avg_duration": 327.252046,
+      "engagement_rate": 50.0,
+      "key_events": 0
+    },
+    {
+      "landing": "/habilitaciones-permisos",
       "query": "consultoria ambiental",
       "users": 3,
       "sessions": 4,
       "avg_duration": 263.07826875,
       "engagement_rate": 75.0,
-      "key_events": 0
-    },
-    {
-      "landing": "/huella-de-carbono",
-      "query": "calcular la huella de carbono",
-      "users": 5,
-      "sessions": 5,
-      "avg_duration": 223.82086360000002,
-      "engagement_rate": 80.0,
       "key_events": 0
     },
     {
@@ -1179,6 +1170,15 @@
       "sessions": 5,
       "avg_duration": 202.403719,
       "engagement_rate": 80.0,
+      "key_events": 0
+    },
+    {
+      "landing": "/huella-de-carbono",
+      "query": "calcular la huella de carbono",
+      "users": 7,
+      "sessions": 7,
+      "avg_duration": 166.72607942857144,
+      "engagement_rate": 85.71428571428571,
       "key_events": 0
     },
     {
@@ -1256,19 +1256,28 @@
     {
       "landing": "/huella-de-carbono",
       "query": "huella de carbono calcular",
-      "users": 18,
-      "sessions": 18,
-      "avg_duration": 67.20504266666666,
-      "engagement_rate": 83.33333333333334,
+      "users": 17,
+      "sessions": 17,
+      "avg_duration": 68.01310176470588,
+      "engagement_rate": 82.35294117647058,
       "key_events": 0
     },
     {
       "landing": "/huella-de-carbono",
       "query": "huella de carbono",
-      "users": 51,
-      "sessions": 56,
-      "avg_duration": 64.74753160714286,
-      "engagement_rate": 62.5,
+      "users": 43,
+      "sessions": 45,
+      "avg_duration": 64.42923315555556,
+      "engagement_rate": 66.66666666666666,
+      "key_events": 0
+    },
+    {
+      "landing": "/aermod",
+      "query": "decreto 1074 18",
+      "users": 4,
+      "sessions": 4,
+      "avg_duration": 63.013977000000004,
+      "engagement_rate": 50.0,
       "key_events": 0
     },
     {
@@ -1294,17 +1303,8 @@
       "query": "calcular huella de carbono",
       "users": 17,
       "sessions": 17,
-      "avg_duration": 42.60132305882353,
+      "avg_duration": 42.76579588235294,
       "engagement_rate": 70.58823529411765,
-      "key_events": 0
-    },
-    {
-      "landing": "/huella-de-carbono",
-      "query": "medicion huella de carbono",
-      "users": 2,
-      "sessions": 2,
-      "avg_duration": 41.308874,
-      "engagement_rate": 50.0,
       "key_events": 0
     },
     {
@@ -1323,6 +1323,15 @@
       "sessions": 2,
       "avg_duration": 36.756219,
       "engagement_rate": 100.0,
+      "key_events": 0
+    },
+    {
+      "landing": "/huella-de-carbono",
+      "query": "medicion huella de carbono",
+      "users": 3,
+      "sessions": 3,
+      "avg_duration": 33.32753833333333,
+      "engagement_rate": 66.66666666666666,
       "key_events": 0
     },
     {
@@ -1398,21 +1407,30 @@
       "key_events": 0
     },
     {
+      "landing": "/aermod",
+      "query": "1074 18",
+      "users": 1,
+      "sessions": 1,
+      "avg_duration": 8.213851,
+      "engagement_rate": 0.0,
+      "key_events": 0
+    },
+    {
+      "landing": "/aermod",
+      "query": "decreto 5965 63",
+      "users": 2,
+      "sessions": 2,
+      "avg_duration": 7.8809275,
+      "engagement_rate": 50.0,
+      "key_events": 0
+    },
+    {
       "landing": "/habilitaciones-permisos",
       "query": "sea consultores",
       "users": 7,
       "sessions": 7,
       "avg_duration": 6.903988428571429,
       "engagement_rate": 42.857142857142854,
-      "key_events": 0
-    },
-    {
-      "landing": "/habilitaciones-permisos",
-      "query": "estudio de impacto ambiental",
-      "users": 2,
-      "sessions": 2,
-      "avg_duration": 4.961362,
-      "engagement_rate": 0.0,
       "key_events": 0
     },
     {
@@ -1425,10 +1443,28 @@
       "key_events": 0
     },
     {
+      "landing": "/habilitaciones-permisos",
+      "query": "agrotecnica fueguina salta capital",
+      "users": 2,
+      "sessions": 2,
+      "avg_duration": 1.3846515,
+      "engagement_rate": 0.0,
+      "key_events": 0
+    },
+    {
       "landing": "/huella-de-carbono",
       "query": "como se mide la huella de carbono",
       "users": 2,
       "sessions": 2,
+      "avg_duration": 0.0,
+      "engagement_rate": 0.0,
+      "key_events": 0
+    },
+    {
+      "landing": "(not set)",
+      "query": "calcular la huella de carbono",
+      "users": 1,
+      "sessions": 1,
       "avg_duration": 0.0,
       "engagement_rate": 0.0,
       "key_events": 0
@@ -1477,24 +1513,6 @@
       "avg_duration": 0.0,
       "engagement_rate": 0.0,
       "key_events": 0
-    },
-    {
-      "landing": "/aermod",
-      "query": "analisis de calidad del aire",
-      "users": 1,
-      "sessions": 1,
-      "avg_duration": 0.0,
-      "engagement_rate": 0.0,
-      "key_events": 0
-    },
-    {
-      "landing": "/aermod",
-      "query": "calidad del aire cordoba",
-      "users": 1,
-      "sessions": 2,
-      "avg_duration": 0.0,
-      "engagement_rate": 0.0,
-      "key_events": 0
     }
   ],
   "native_google_ads_v23": {
@@ -1504,23 +1522,23 @@
         "campaign": "CAMPAÑA-UNI-HAB.AR",
         "status": "ENABLED",
         "daily_budget": 5400.0,
-        "impressions_30d": 5015,
-        "clicks_30d": 156,
-        "cost_30d": 163816.17,
-        "search_impression_share_pct": 31.0,
-        "lost_is_budget_pct": 18.4,
-        "lost_is_rank_pct": 50.7
+        "impressions_30d": 5118,
+        "clicks_30d": 173,
+        "cost_30d": 171869.56,
+        "search_impression_share_pct": 32.7,
+        "lost_is_budget_pct": 13.7,
+        "lost_is_rank_pct": 53.5
       },
       {
         "campaign": "CAMPAÑA-UNI-HUELLA-EXT.AR #2",
         "status": "ENABLED",
         "daily_budget": 4000.0,
-        "impressions_30d": 957,
-        "clicks_30d": 132,
-        "cost_30d": 130405.33,
-        "search_impression_share_pct": 12.9,
-        "lost_is_budget_pct": 71.2,
-        "lost_is_rank_pct": 15.8
+        "impressions_30d": 930,
+        "clicks_30d": 124,
+        "cost_30d": 122249.19,
+        "search_impression_share_pct": 14.2,
+        "lost_is_budget_pct": 66.8,
+        "lost_is_rank_pct": 19.0
       }
     ],
     "keywords_quality_score": [
@@ -1532,21 +1550,9 @@
         "creative_quality": "N/A",
         "landing_experience": "N/A",
         "expected_ctr": "N/A",
-        "impressions_30d": 1790,
+        "impressions_30d": 1677,
         "clicks_30d": 64,
-        "cost_30d": 62116.42
-      },
-      {
-        "ad_group": "Consultoría - Habilitaciones",
-        "keyword": "consultora medio ambiente",
-        "match_type": "PHRASE",
-        "quality_score": 5,
-        "creative_quality": "ABOVE_AVERAGE",
-        "landing_experience": "AVERAGE",
-        "expected_ctr": "BELOW_AVERAGE",
-        "impressions_30d": 367,
-        "clicks_30d": 6,
-        "cost_30d": 7217.1
+        "cost_30d": 58564.12
       },
       {
         "ad_group": "Consultoría - Habilitaciones",
@@ -1556,9 +1562,21 @@
         "creative_quality": "N/A",
         "landing_experience": "N/A",
         "expected_ctr": "N/A",
-        "impressions_30d": 347,
-        "clicks_30d": 14,
-        "cost_30d": 17540.53
+        "impressions_30d": 350,
+        "clicks_30d": 15,
+        "cost_30d": 19477.72
+      },
+      {
+        "ad_group": "Consultoría - Habilitaciones",
+        "keyword": "consultora medio ambiente",
+        "match_type": "PHRASE",
+        "quality_score": 5,
+        "creative_quality": "ABOVE_AVERAGE",
+        "landing_experience": "AVERAGE",
+        "expected_ctr": "BELOW_AVERAGE",
+        "impressions_30d": 327,
+        "clicks_30d": 8,
+        "cost_30d": 6936.46
       },
       {
         "ad_group": "Consultoría - Habilitaciones",
@@ -1568,21 +1586,33 @@
         "creative_quality": "N/A",
         "landing_experience": "N/A",
         "expected_ctr": "N/A",
-        "impressions_30d": 265,
+        "impressions_30d": 288,
         "clicks_30d": 7,
-        "cost_30d": 11362.81
+        "cost_30d": 11053.78
       },
       {
         "ad_group": "Consultoría - Habilitaciones",
         "keyword": "gestoria medioambiental",
         "match_type": "PHRASE",
+        "quality_score": 3,
+        "creative_quality": "ABOVE_AVERAGE",
+        "landing_experience": "BELOW_AVERAGE",
+        "expected_ctr": "BELOW_AVERAGE",
+        "impressions_30d": 265,
+        "clicks_30d": 15,
+        "cost_30d": 14757.42
+      },
+      {
+        "ad_group": "Consultoría - Habilitaciones",
+        "keyword": "empresas de gestion ambiental",
+        "match_type": "PHRASE",
         "quality_score": null,
         "creative_quality": "N/A",
         "landing_experience": "N/A",
         "expected_ctr": "N/A",
-        "impressions_30d": 245,
-        "clicks_30d": 10,
-        "cost_30d": 12478.54
+        "impressions_30d": 238,
+        "clicks_30d": 11,
+        "cost_30d": 11737.88
       },
       {
         "ad_group": "Consultoría - Habilitaciones",
@@ -1592,45 +1622,9 @@
         "creative_quality": "N/A",
         "landing_experience": "N/A",
         "expected_ctr": "N/A",
-        "impressions_30d": 220,
+        "impressions_30d": 221,
         "clicks_30d": 6,
         "cost_30d": 8292.11
-      },
-      {
-        "ad_group": "Ingenieria / Gestión",
-        "keyword": "informe de impacto ambiental",
-        "match_type": "PHRASE",
-        "quality_score": 1,
-        "creative_quality": "BELOW_AVERAGE",
-        "landing_experience": "BELOW_AVERAGE",
-        "expected_ctr": "BELOW_AVERAGE",
-        "impressions_30d": 194,
-        "clicks_30d": 3,
-        "cost_30d": 4874.94
-      },
-      {
-        "ad_group": "Grupo Huella",
-        "keyword": "huella de carbono calcular",
-        "match_type": "PHRASE",
-        "quality_score": 6,
-        "creative_quality": "AVERAGE",
-        "landing_experience": "BELOW_AVERAGE",
-        "expected_ctr": "ABOVE_AVERAGE",
-        "impressions_30d": 184,
-        "clicks_30d": 46,
-        "cost_30d": 37903.8
-      },
-      {
-        "ad_group": "Grupo Huella",
-        "keyword": "mide tu huella de carbono",
-        "match_type": "PHRASE",
-        "quality_score": 5,
-        "creative_quality": "BELOW_AVERAGE",
-        "landing_experience": "BELOW_AVERAGE",
-        "expected_ctr": "ABOVE_AVERAGE",
-        "impressions_30d": 181,
-        "clicks_30d": 21,
-        "cost_30d": 25093.81
       },
       {
         "ad_group": "Grupo Huella",
@@ -1640,9 +1634,33 @@
         "creative_quality": "AVERAGE",
         "landing_experience": "BELOW_AVERAGE",
         "expected_ctr": "ABOVE_AVERAGE",
-        "impressions_30d": 174,
-        "clicks_30d": 21,
-        "cost_30d": 21536.74
+        "impressions_30d": 207,
+        "clicks_30d": 19,
+        "cost_30d": 16097.59
+      },
+      {
+        "ad_group": "Grupo Huella",
+        "keyword": "mide tu huella de carbono",
+        "match_type": "PHRASE",
+        "quality_score": 5,
+        "creative_quality": "BELOW_AVERAGE",
+        "landing_experience": "BELOW_AVERAGE",
+        "expected_ctr": "ABOVE_AVERAGE",
+        "impressions_30d": 195,
+        "clicks_30d": 24,
+        "cost_30d": 23733.49
+      },
+      {
+        "ad_group": "Ingenieria / Gestión",
+        "keyword": "informe de impacto ambiental",
+        "match_type": "PHRASE",
+        "quality_score": 1,
+        "creative_quality": "BELOW_AVERAGE",
+        "landing_experience": "BELOW_AVERAGE",
+        "expected_ctr": "BELOW_AVERAGE",
+        "impressions_30d": 181,
+        "clicks_30d": 1,
+        "cost_30d": 1707.27
       },
       {
         "ad_group": "Consultoría - Habilitaciones",
@@ -1652,57 +1670,9 @@
         "creative_quality": "BELOW_AVERAGE",
         "landing_experience": "BELOW_AVERAGE",
         "expected_ctr": "BELOW_AVERAGE",
-        "impressions_30d": 169,
+        "impressions_30d": 170,
         "clicks_30d": 4,
-        "cost_30d": 4967.67
-      },
-      {
-        "ad_group": "Consultoría - Habilitaciones",
-        "keyword": "asesoría medioambiental",
-        "match_type": "PHRASE",
-        "quality_score": null,
-        "creative_quality": "N/A",
-        "landing_experience": "N/A",
-        "expected_ctr": "N/A",
-        "impressions_30d": 169,
-        "clicks_30d": 4,
-        "cost_30d": 4908.52
-      },
-      {
-        "ad_group": "Ingenieria / Gestión",
-        "keyword": "ingeniero en ambiental",
-        "match_type": "PHRASE",
-        "quality_score": null,
-        "creative_quality": "N/A",
-        "landing_experience": "N/A",
-        "expected_ctr": "N/A",
-        "impressions_30d": 160,
-        "clicks_30d": 4,
-        "cost_30d": 1575.56
-      },
-      {
-        "ad_group": "Consultoría - Habilitaciones",
-        "keyword": "consultoria ambiental",
-        "match_type": "PHRASE",
-        "quality_score": 7,
-        "creative_quality": "ABOVE_AVERAGE",
-        "landing_experience": "AVERAGE",
-        "expected_ctr": "AVERAGE",
-        "impressions_30d": 148,
-        "clicks_30d": 6,
-        "cost_30d": 6028.52
-      },
-      {
-        "ad_group": "Ingenieria / Gestión",
-        "keyword": "certificado de aptitud ambiental",
-        "match_type": "PHRASE",
-        "quality_score": 1,
-        "creative_quality": "BELOW_AVERAGE",
-        "landing_experience": "BELOW_AVERAGE",
-        "expected_ctr": "BELOW_AVERAGE",
-        "impressions_30d": 148,
-        "clicks_30d": 2,
-        "cost_30d": 3900.01
+        "cost_30d": 4150.07
       },
       {
         "ad_group": "Consultoría - Habilitaciones",
@@ -1712,9 +1682,33 @@
         "creative_quality": "AVERAGE",
         "landing_experience": "BELOW_AVERAGE",
         "expected_ctr": "BELOW_AVERAGE",
-        "impressions_30d": 143,
-        "clicks_30d": 2,
-        "cost_30d": 802.7
+        "impressions_30d": 160,
+        "clicks_30d": 3,
+        "cost_30d": 3123.7
+      },
+      {
+        "ad_group": "Ingenieria / Gestión",
+        "keyword": "ingeniero en ambiental",
+        "match_type": "PHRASE",
+        "quality_score": null,
+        "creative_quality": "N/A",
+        "landing_experience": "N/A",
+        "expected_ctr": "N/A",
+        "impressions_30d": 159,
+        "clicks_30d": 3,
+        "cost_30d": 573.7
+      },
+      {
+        "ad_group": "Consultoría - Habilitaciones",
+        "keyword": "asesoría medioambiental",
+        "match_type": "PHRASE",
+        "quality_score": null,
+        "creative_quality": "N/A",
+        "landing_experience": "N/A",
+        "expected_ctr": "N/A",
+        "impressions_30d": 158,
+        "clicks_30d": 5,
+        "cost_30d": 5119.57
       },
       {
         "ad_group": "Consultoría - Habilitaciones",
@@ -1724,9 +1718,45 @@
         "creative_quality": "N/A",
         "landing_experience": "N/A",
         "expected_ctr": "N/A",
-        "impressions_30d": 140,
+        "impressions_30d": 153,
+        "clicks_30d": 3,
+        "cost_30d": 1329.46
+      },
+      {
+        "ad_group": "Consultoría - Habilitaciones",
+        "keyword": "consultoria ambiental",
+        "match_type": "PHRASE",
+        "quality_score": 7,
+        "creative_quality": "ABOVE_AVERAGE",
+        "landing_experience": "AVERAGE",
+        "expected_ctr": "AVERAGE",
+        "impressions_30d": 149,
+        "clicks_30d": 7,
+        "cost_30d": 7672.93
+      },
+      {
+        "ad_group": "Ingenieria / Gestión",
+        "keyword": "certificado de aptitud ambiental",
+        "match_type": "PHRASE",
+        "quality_score": 2,
+        "creative_quality": "AVERAGE",
+        "landing_experience": "BELOW_AVERAGE",
+        "expected_ctr": "BELOW_AVERAGE",
+        "impressions_30d": 136,
         "clicks_30d": 2,
-        "cost_30d": 1065.78
+        "cost_30d": 3900.01
+      },
+      {
+        "ad_group": "Grupo Huella",
+        "keyword": "huella de carbono empresas",
+        "match_type": "PHRASE",
+        "quality_score": 2,
+        "creative_quality": "AVERAGE",
+        "landing_experience": "BELOW_AVERAGE",
+        "expected_ctr": "BELOW_AVERAGE",
+        "impressions_30d": 124,
+        "clicks_30d": 16,
+        "cost_30d": 28413.44
       },
       {
         "ad_group": "Consultoría - Habilitaciones",
@@ -1736,45 +1766,9 @@
         "creative_quality": "ABOVE_AVERAGE",
         "landing_experience": "BELOW_AVERAGE",
         "expected_ctr": "BELOW_AVERAGE",
-        "impressions_30d": 135,
+        "impressions_30d": 121,
         "clicks_30d": 6,
         "cost_30d": 2805.39
-      },
-      {
-        "ad_group": "Grupo Huella",
-        "keyword": "reducir la huella de carbono",
-        "match_type": "PHRASE",
-        "quality_score": 1,
-        "creative_quality": "BELOW_AVERAGE",
-        "landing_experience": "BELOW_AVERAGE",
-        "expected_ctr": "BELOW_AVERAGE",
-        "impressions_30d": 133,
-        "clicks_30d": 5,
-        "cost_30d": 2131.01
-      },
-      {
-        "ad_group": "Ingenieria / Gestión",
-        "keyword": "ingenieria ambiental",
-        "match_type": "PHRASE",
-        "quality_score": null,
-        "creative_quality": "N/A",
-        "landing_experience": "N/A",
-        "expected_ctr": "N/A",
-        "impressions_30d": 99,
-        "clicks_30d": 3,
-        "cost_30d": 1399.41
-      },
-      {
-        "ad_group": "Grupo Huella",
-        "keyword": "huella de carbono empresas",
-        "match_type": "PHRASE",
-        "quality_score": 4,
-        "creative_quality": "AVERAGE",
-        "landing_experience": "BELOW_AVERAGE",
-        "expected_ctr": "AVERAGE",
-        "impressions_30d": 96,
-        "clicks_30d": 11,
-        "cost_30d": 20864.76
       },
       {
         "ad_group": "Consultoría - Habilitaciones",
@@ -1784,21 +1778,57 @@
         "creative_quality": "N/A",
         "landing_experience": "N/A",
         "expected_ctr": "N/A",
-        "impressions_30d": 74,
-        "clicks_30d": 1,
-        "cost_30d": 2195.83
+        "impressions_30d": 109,
+        "clicks_30d": 2,
+        "cost_30d": 3145.81
+      },
+      {
+        "ad_group": "Grupo Huella",
+        "keyword": "huella de carbono calcular",
+        "match_type": "PHRASE",
+        "quality_score": 6,
+        "creative_quality": "AVERAGE",
+        "landing_experience": "BELOW_AVERAGE",
+        "expected_ctr": "ABOVE_AVERAGE",
+        "impressions_30d": 108,
+        "clicks_30d": 30,
+        "cost_30d": 24891.06
+      },
+      {
+        "ad_group": "Ingenieria / Gestión",
+        "keyword": "ingenieria ambiental",
+        "match_type": "PHRASE",
+        "quality_score": null,
+        "creative_quality": "N/A",
+        "landing_experience": "N/A",
+        "expected_ctr": "N/A",
+        "impressions_30d": 106,
+        "clicks_30d": 4,
+        "cost_30d": 1838.19
+      },
+      {
+        "ad_group": "Grupo Huella",
+        "keyword": "reducir la huella de carbono",
+        "match_type": "PHRASE",
+        "quality_score": 1,
+        "creative_quality": "BELOW_AVERAGE",
+        "landing_experience": "BELOW_AVERAGE",
+        "expected_ctr": "BELOW_AVERAGE",
+        "impressions_30d": 98,
+        "clicks_30d": 9,
+        "cost_30d": 4533.81
       },
       {
         "ad_group": "Grupo Huella",
         "keyword": "como calcular la huella de carbono",
         "match_type": "PHRASE",
-        "quality_score": 3,
-        "creative_quality": "BELOW_AVERAGE",
+        "quality_score": 6,
+        "creative_quality": "AVERAGE",
         "landing_experience": "BELOW_AVERAGE",
-        "expected_ctr": "AVERAGE",
-        "impressions_30d": 74,
-        "clicks_30d": 13,
-        "cost_30d": 8390.75
+        "expected_ctr": "ABOVE_AVERAGE",
+        "impressions_30d": 71,
+        "clicks_30d": 12,
+        "cost_30d": 8131.5
       },
       {
         "ad_group": "Ingenieria / Gestión",
@@ -1813,18 +1843,6 @@
         "cost_30d": 889.86
       },
       {
-        "ad_group": "Ingenieria / Gestión",
-        "keyword": "gestión ambiental",
-        "match_type": "PHRASE",
-        "quality_score": 1,
-        "creative_quality": "BELOW_AVERAGE",
-        "landing_experience": "BELOW_AVERAGE",
-        "expected_ctr": "BELOW_AVERAGE",
-        "impressions_30d": 63,
-        "clicks_30d": 4,
-        "cost_30d": 4391.42
-      },
-      {
         "ad_group": "Consultoría - Habilitaciones",
         "keyword": "consultoria de impacto ambiental",
         "match_type": "PHRASE",
@@ -1832,9 +1850,9 @@
         "creative_quality": "ABOVE_AVERAGE",
         "landing_experience": "AVERAGE",
         "expected_ctr": "AVERAGE",
-        "impressions_30d": 48,
-        "clicks_30d": 6,
-        "cost_30d": 4461.1
+        "impressions_30d": 41,
+        "clicks_30d": 5,
+        "cost_30d": 4252.17
       },
       {
         "ad_group": "Grupo Huella",
@@ -1844,33 +1862,9 @@
         "creative_quality": "N/A",
         "landing_experience": "N/A",
         "expected_ctr": "N/A",
-        "impressions_30d": 25,
-        "clicks_30d": 5,
-        "cost_30d": 4408.35
-      },
-      {
-        "ad_group": "Grupo Huella",
-        "keyword": "inventario de gases de efecto invernadero",
-        "match_type": "PHRASE",
-        "quality_score": 1,
-        "creative_quality": "BELOW_AVERAGE",
-        "landing_experience": "BELOW_AVERAGE",
-        "expected_ctr": "BELOW_AVERAGE",
-        "impressions_30d": 23,
-        "clicks_30d": 0,
-        "cost_30d": 0.0
-      },
-      {
-        "ad_group": "Grupo Huella",
-        "keyword": "calculo de la huella de carbono de una empresa",
-        "match_type": "PHRASE",
-        "quality_score": 3,
-        "creative_quality": "BELOW_AVERAGE",
-        "landing_experience": "BELOW_AVERAGE",
-        "expected_ctr": "AVERAGE",
-        "impressions_30d": 22,
-        "clicks_30d": 2,
-        "cost_30d": 904.6
+        "impressions_30d": 31,
+        "clicks_30d": 4,
+        "cost_30d": 4288.15
       },
       {
         "ad_group": "Grupo Huella",
@@ -1880,55 +1874,31 @@
         "creative_quality": "N/A",
         "landing_experience": "N/A",
         "expected_ctr": "N/A",
-        "impressions_30d": 15,
-        "clicks_30d": 2,
-        "cost_30d": 1669.88
-      },
-      {
-        "ad_group": "Consultoría - Habilitaciones",
-        "keyword": "empresa de consultoria ambiental",
-        "match_type": "PHRASE",
-        "quality_score": 7,
-        "creative_quality": "ABOVE_AVERAGE",
-        "landing_experience": "AVERAGE",
-        "expected_ctr": "AVERAGE",
-        "impressions_30d": 9,
+        "impressions_30d": 25,
         "clicks_30d": 1,
-        "cost_30d": 541.95
+        "cost_30d": 622.41
+      },
+      {
+        "ad_group": "Grupo Huella",
+        "keyword": "calculo de la huella de carbono de una empresa",
+        "match_type": "PHRASE",
+        "quality_score": 3,
+        "creative_quality": "BELOW_AVERAGE",
+        "landing_experience": "BELOW_AVERAGE",
+        "expected_ctr": "AVERAGE",
+        "impressions_30d": 21,
+        "clicks_30d": 3,
+        "cost_30d": 1435.14
       },
       {
         "ad_group": "Consultoría - Habilitaciones",
-        "keyword": "permiso de impacto ambiental",
+        "keyword": "gestor ambiental",
         "match_type": "PHRASE",
-        "quality_score": null,
-        "creative_quality": "N/A",
-        "landing_experience": "N/A",
-        "expected_ctr": "N/A",
-        "impressions_30d": 9,
-        "clicks_30d": 0,
-        "cost_30d": 0.0
-      },
-      {
-        "ad_group": "Grupo Huella",
-        "keyword": "presupuesto huella de carbono",
-        "match_type": "PHRASE",
-        "quality_score": null,
-        "creative_quality": "N/A",
-        "landing_experience": "N/A",
-        "expected_ctr": "N/A",
-        "impressions_30d": 9,
-        "clicks_30d": 2,
-        "cost_30d": 2946.76
-      },
-      {
-        "ad_group": "Grupo Huella",
-        "keyword": "medir huella de carbono empresa",
-        "match_type": "PHRASE",
-        "quality_score": 6,
-        "creative_quality": "AVERAGE",
+        "quality_score": 3,
+        "creative_quality": "ABOVE_AVERAGE",
         "landing_experience": "BELOW_AVERAGE",
-        "expected_ctr": "ABOVE_AVERAGE",
-        "impressions_30d": 8,
+        "expected_ctr": "BELOW_AVERAGE",
+        "impressions_30d": 17,
         "clicks_30d": 0,
         "cost_30d": 0.0
       },
@@ -1940,19 +1910,43 @@
         "creative_quality": "AVERAGE",
         "landing_experience": "BELOW_AVERAGE",
         "expected_ctr": "ABOVE_AVERAGE",
-        "impressions_30d": 8,
+        "impressions_30d": 17,
         "clicks_30d": 3,
         "cost_30d": 1757.17
       },
       {
         "ad_group": "Consultoría - Habilitaciones",
-        "keyword": "permiso de funcionamiento ambiental",
+        "keyword": "empresa de consultoria ambiental",
+        "match_type": "PHRASE",
+        "quality_score": 7,
+        "creative_quality": "ABOVE_AVERAGE",
+        "landing_experience": "AVERAGE",
+        "expected_ctr": "AVERAGE",
+        "impressions_30d": 12,
+        "clicks_30d": 1,
+        "cost_30d": 541.95
+      },
+      {
+        "ad_group": "Grupo Huella",
+        "keyword": "presupuesto huella de carbono",
         "match_type": "PHRASE",
         "quality_score": null,
         "creative_quality": "N/A",
         "landing_experience": "N/A",
         "expected_ctr": "N/A",
-        "impressions_30d": 5,
+        "impressions_30d": 11,
+        "clicks_30d": 1,
+        "cost_30d": 2695.46
+      },
+      {
+        "ad_group": "Grupo Huella",
+        "keyword": "inventario de gases de efecto invernadero",
+        "match_type": "PHRASE",
+        "quality_score": 1,
+        "creative_quality": "BELOW_AVERAGE",
+        "landing_experience": "BELOW_AVERAGE",
+        "expected_ctr": "BELOW_AVERAGE",
+        "impressions_30d": 9,
         "clicks_30d": 0,
         "cost_30d": 0.0
       },
@@ -1964,6 +1958,54 @@
         "creative_quality": "ABOVE_AVERAGE",
         "landing_experience": "BELOW_AVERAGE",
         "expected_ctr": "BELOW_AVERAGE",
+        "impressions_30d": 6,
+        "clicks_30d": 1,
+        "cost_30d": 2852.27
+      },
+      {
+        "ad_group": "Grupo Huella",
+        "keyword": "huella de carbono de empresas",
+        "match_type": "PHRASE",
+        "quality_score": 2,
+        "creative_quality": "AVERAGE",
+        "landing_experience": "BELOW_AVERAGE",
+        "expected_ctr": "BELOW_AVERAGE",
+        "impressions_30d": 6,
+        "clicks_30d": 0,
+        "cost_30d": 0.0
+      },
+      {
+        "ad_group": "Ingenieria / Gestión",
+        "keyword": "gestión ambiental",
+        "match_type": "EXACT",
+        "quality_score": 1,
+        "creative_quality": "BELOW_AVERAGE",
+        "landing_experience": "BELOW_AVERAGE",
+        "expected_ctr": "BELOW_AVERAGE",
+        "impressions_30d": 5,
+        "clicks_30d": 0,
+        "cost_30d": 0.0
+      },
+      {
+        "ad_group": "Consultoría - Habilitaciones",
+        "keyword": "permiso de impacto ambiental",
+        "match_type": "PHRASE",
+        "quality_score": null,
+        "creative_quality": "N/A",
+        "landing_experience": "N/A",
+        "expected_ctr": "N/A",
+        "impressions_30d": 4,
+        "clicks_30d": 0,
+        "cost_30d": 0.0
+      },
+      {
+        "ad_group": "Consultoría - Habilitaciones",
+        "keyword": "permiso de funcionamiento ambiental",
+        "match_type": "PHRASE",
+        "quality_score": null,
+        "creative_quality": "N/A",
+        "landing_experience": "N/A",
+        "expected_ctr": "N/A",
         "impressions_30d": 3,
         "clicks_30d": 0,
         "cost_30d": 0.0
@@ -1976,17 +2018,17 @@
         "creative_quality": "N/A",
         "landing_experience": "N/A",
         "expected_ctr": "N/A",
-        "impressions_30d": 2,
+        "impressions_30d": 1,
         "clicks_30d": 1,
         "cost_30d": 2797.69
       }
     ],
     "quality_score_summary": {
-      "weighted_avg_qs": 3.66,
-      "total_scored_keywords": 21,
-      "critical_keywords_count": 11,
-      "below_avg_landing_count": 17,
-      "total_cost_30d": 158573.44
+      "weighted_avg_qs": 3.7,
+      "total_scored_keywords": 23,
+      "critical_keywords_count": 14,
+      "below_avg_landing_count": 19,
+      "total_cost_30d": 161692.84
     },
     "rsa_ads": [
       {
@@ -2007,10 +2049,10 @@
           "Gestión integral ante ACUMAR, OPDS, APRA, Nacion, Autoridad del Agua y Municipios.",
           "Simplificá tus trámites ambientales. Ingresá y Agendá una Reunión"
         ],
-        "impressions_30d": 2242,
-        "clicks_30d": 69,
-        "ctr_30d": 3.08,
-        "cost_30d": 73913.98
+        "impressions_30d": 2193,
+        "clicks_30d": 75,
+        "ctr_30d": 3.42,
+        "cost_30d": 72881.05
       },
       {
         "ad_id": "791550456360",
@@ -2030,10 +2072,10 @@
           "Gestionamos Permisos y Habilitaciones ante organismos oficiales. Asesoramiento Experto.",
           "Nos encargamos de todo el proceso de habilitaciones y permisos. Ingresá y Agendá Reunión"
         ],
-        "impressions_30d": 1615,
-        "clicks_30d": 52,
-        "ctr_30d": 3.22,
-        "cost_30d": 59820.92
+        "impressions_30d": 1480,
+        "clicks_30d": 54,
+        "ctr_30d": 3.65,
+        "cost_30d": 56606.42
       },
       {
         "ad_id": "818191502823",
@@ -2053,10 +2095,10 @@
           "Gestión integral ante ACUMAR, OPDS, APRA, Autoridad del Agua y Municipios.",
           "Simplificá tus trámites ambientales. Ingresá y Agendá una Reunión"
         ],
-        "impressions_30d": 907,
-        "clicks_30d": 29,
-        "ctr_30d": 3.2,
-        "cost_30d": 19326.7
+        "impressions_30d": 852,
+        "clicks_30d": 21,
+        "ctr_30d": 2.46,
+        "cost_30d": 10866.74
       },
       {
         "ad_id": "809591338682",
@@ -2076,33 +2118,10 @@
           "Que las normativas ambientales no frenen tu negocio",
           "Mide el impacto de tu organización. Cumple normativas internacionales y Gana clientes"
         ],
-        "impressions_30d": 589,
-        "clicks_30d": 99,
-        "ctr_30d": 16.81,
-        "cost_30d": 101496.61
-      },
-      {
-        "ad_id": "829275931174",
-        "ad_group": "Grupo Huella",
-        "ad_strength": "EXCELLENT",
-        "final_url": "https://www.dhartec.com/huella-de-carbono/",
-        "headlines": [
-          "Huella de Carbono Corporativa",
-          "Asesoramiento Especializado",
-          "Dhartec: Consultoría B2B",
-          "Mide Emisiones de tu Empresa",
-          "Mide el Impacto Ambiental",
-          "Reducir la Huella de Carbono"
-        ],
-        "descriptions": [
-          "Acompañamos a tu empresa en la medición, gestión y reducción de su huella de carbono",
-          "Contacto Ahora",
-          "Asesoramiento integral para empresas y organizaciones. Mira Más"
-        ],
-        "impressions_30d": 368,
-        "clicks_30d": 33,
-        "ctr_30d": 8.97,
-        "cost_30d": 28908.72
+        "impressions_30d": 745,
+        "clicks_30d": 102,
+        "ctr_30d": 13.69,
+        "cost_30d": 104808.38
       },
       {
         "ad_id": "834268421515",
@@ -2122,382 +2141,413 @@
           "Gestionamos Permisos y Habilitaciones ante organismos oficiales. Asesoramiento Experto.",
           "Nos encargamos de todo el proceso de habilitaciones y permisos. Ingresá y Agendá Reunión"
         ],
-        "impressions_30d": 251,
-        "clicks_30d": 6,
-        "ctr_30d": 2.39,
-        "cost_30d": 10754.57
+        "impressions_30d": 593,
+        "clicks_30d": 23,
+        "ctr_30d": 3.88,
+        "cost_30d": 31515.36
+      },
+      {
+        "ad_id": "829275931174",
+        "ad_group": "Grupo Huella",
+        "ad_strength": "EXCELLENT",
+        "final_url": "https://www.dhartec.com/huella-de-carbono/",
+        "headlines": [
+          "Huella de Carbono Corporativa",
+          "Asesoramiento Especializado",
+          "Dhartec: Consultoría B2B",
+          "Mide Emisiones de tu Empresa",
+          "Mide el Impacto Ambiental",
+          "Reducir la Huella de Carbono"
+        ],
+        "descriptions": [
+          "Acompañamos a tu empresa en la medición, gestión y reducción de su huella de carbono",
+          "Contacto Ahora",
+          "Asesoramiento integral para empresas y organizaciones. Mira Más"
+        ],
+        "impressions_30d": 185,
+        "clicks_30d": 22,
+        "ctr_30d": 11.89,
+        "cost_30d": 17440.81
       }
     ]
   },
   "device_matrix": {
     "Google Ads": {
       "desktop": {
-        "sessions": 325,
-        "engagement_rate": 56.3,
-        "avg_duration": 142.2,
+        "sessions": 341,
+        "engagement_rate": 54.5,
+        "avg_duration": 131.5,
         "key_events": 3,
-        "conv_rate": 0.92
+        "conv_rate": 0.88
       },
       "mobile": {
-        "sessions": 611,
-        "engagement_rate": 61.7,
-        "avg_duration": 70.5,
-        "key_events": 1,
-        "conv_rate": 0.16
+        "sessions": 618,
+        "engagement_rate": 60.8,
+        "avg_duration": 65.5,
+        "key_events": 4,
+        "conv_rate": 0.65
       }
     },
     "Meta Ads (IG/FB/AN)": {
       "desktop": {
-        "sessions": 62,
-        "engagement_rate": 32.3,
-        "avg_duration": 118.1,
-        "key_events": 8,
-        "conv_rate": 12.9
+        "sessions": 66,
+        "engagement_rate": 34.8,
+        "avg_duration": 111.1,
+        "key_events": 11,
+        "conv_rate": 16.67
       },
       "mobile": {
-        "sessions": 9993,
-        "engagement_rate": 14.5,
-        "avg_duration": 82.2,
-        "key_events": 4,
-        "conv_rate": 0.04
+        "sessions": 9950,
+        "engagement_rate": 14.4,
+        "avg_duration": 82.1,
+        "key_events": 5,
+        "conv_rate": 0.05
       }
     },
     "Google Orgánico": {
       "desktop": {
-        "sessions": 269,
-        "engagement_rate": 61.0,
-        "avg_duration": 261.8,
-        "key_events": 30,
-        "conv_rate": 11.15
+        "sessions": 261,
+        "engagement_rate": 60.9,
+        "avg_duration": 272.5,
+        "key_events": 24,
+        "conv_rate": 9.2
       },
       "mobile": {
-        "sessions": 69,
-        "engagement_rate": 65.2,
-        "avg_duration": 184.5,
-        "key_events": 4,
-        "conv_rate": 5.8
+        "sessions": 84,
+        "engagement_rate": 65.5,
+        "avg_duration": 166.9,
+        "key_events": 6,
+        "conv_rate": 7.14
       }
     },
     "Directo": {
       "desktop": {
-        "sessions": 796,
-        "engagement_rate": 21.4,
-        "avg_duration": 50.6,
-        "key_events": 39,
-        "conv_rate": 4.9
+        "sessions": 850,
+        "engagement_rate": 20.0,
+        "avg_duration": 38.7,
+        "key_events": 30,
+        "conv_rate": 3.53
       },
       "mobile": {
-        "sessions": 273,
-        "engagement_rate": 36.3,
-        "avg_duration": 13.5,
+        "sessions": 270,
+        "engagement_rate": 36.7,
+        "avg_duration": 16.4,
         "key_events": 66,
-        "conv_rate": 24.18
+        "conv_rate": 24.44
       }
     }
   },
   "hablemos_audit": {
-    "hablemos_page_views_90d": 154,
-    "hablemos_conversions_90d": 154,
-    "hablemos_session_starts_90d": 82,
+    "hablemos_page_views_90d": 146,
+    "hablemos_conversions_90d": 146,
+    "hablemos_session_starts_90d": 83,
     "is_1to1_pageview_trigger": true,
-    "direct_session_reset_pct": 53.2,
+    "direct_session_reset_pct": 56.8,
     "conversion_attribution_breakdown": [
       {
         "first_user_source_medium": "(direct) / (none)",
         "session_source_medium": "(direct) / (none)",
         "page_referrer": "(sin referrer)",
-        "sessions": 1030,
-        "key_events": 79,
-        "avg_duration": 27.2
+        "sessions": 1079,
+        "key_events": 78,
+        "avg_duration": 24.2
       },
       {
         "first_user_source_medium": "(direct) / (none)",
         "session_source_medium": "(direct) / (none)",
         "page_referrer": "https://www.dhartec.com/",
-        "sessions": 36,
-        "key_events": 16,
-        "avg_duration": 84.8
+        "sessions": 39,
+        "key_events": 15,
+        "avg_duration": 80.3
       },
       {
         "first_user_source_medium": "google / organic",
         "session_source_medium": "google / organic",
         "page_referrer": "https://www.dhartec.com/",
         "sessions": 56,
-        "key_events": 13,
-        "avg_duration": 186.7
-      },
-      {
-        "first_user_source_medium": "google / organic",
-        "session_source_medium": "google / organic",
-        "page_referrer": "https://www.dhartec.com/empresa-b/",
-        "sessions": 10,
-        "key_events": 10,
-        "avg_duration": 57.5
+        "key_events": 11,
+        "avg_duration": 197.2
       },
       {
         "first_user_source_medium": "google / organic",
         "session_source_medium": "google / organic",
         "page_referrer": "(sin referrer)",
         "sessions": 17,
-        "key_events": 7,
-        "avg_duration": 318.6
+        "key_events": 8,
+        "avg_duration": 298.5
       },
       {
         "first_user_source_medium": "meta / paid_social",
         "session_source_medium": "meta / paid_social",
         "page_referrer": "(sin referrer)",
-        "sessions": 26,
-        "key_events": 3,
-        "avg_duration": 7.1
+        "sessions": 31,
+        "key_events": 6,
+        "avg_duration": 6.0
+      },
+      {
+        "first_user_source_medium": "google / organic",
+        "session_source_medium": "google / organic",
+        "page_referrer": "https://www.dhartec.com/empresa-b/",
+        "sessions": 9,
+        "key_events": 6,
+        "avg_duration": 64.0
       },
       {
         "first_user_source_medium": "meta / paid_social",
         "session_source_medium": "meta / paid_social",
         "page_referrer": "http://m.facebook.com/",
-        "sessions": 116,
-        "key_events": 2,
-        "avg_duration": 41.2
+        "sessions": 125,
+        "key_events": 3,
+        "avg_duration": 42.1
       },
       {
         "first_user_source_medium": "google / cpc",
         "session_source_medium": "google / cpc",
         "page_referrer": "https://www.google.com/",
-        "sessions": 797,
-        "key_events": 1,
-        "avg_duration": 85.6
+        "sessions": 804,
+        "key_events": 2,
+        "avg_duration": 78.5
+      },
+      {
+        "first_user_source_medium": "ig / social",
+        "session_source_medium": "ig / social",
+        "page_referrer": "https://l.instagram.com/",
+        "sessions": 8,
+        "key_events": 2,
+        "avg_duration": 38.7
       },
       {
         "first_user_source_medium": "google / organic",
         "session_source_medium": "google / organic",
         "page_referrer": "https://www.dhartec.com/nosotros/",
-        "sessions": 18,
+        "sessions": 20,
         "key_events": 1,
-        "avg_duration": 167.7
+        "avg_duration": 181.7
       }
     ]
   },
   "geo_summary": [
     {
       "province": "Buenos Aires",
-      "sessions": 4413,
-      "avg_duration": 104.4,
-      "engagement_rate": 20.9,
-      "key_events": 30,
+      "sessions": 4406,
+      "avg_duration": 103.4,
+      "engagement_rate": 21.1,
+      "key_events": 26,
       "top_segments": [
-        "Meta Ads (IG/FB/AN): 3995 ses (1m 36s, 17% eng)",
-        "Google Ads: 224 ses (2m 0s, 60% eng)",
-        "Google Orgánico: 120 ses (3m 46s, 61% eng)"
+        "Meta Ads (IG/FB/AN): 3978 ses (1m 36s, 17% eng)",
+        "Google Ads: 223 ses (1m 48s, 61% eng)",
+        "Google Orgánico: 136 ses (3m 57s, 63% eng)"
       ]
     },
     {
       "province": "Buenos Aires",
-      "sessions": 1909,
-      "avg_duration": 65.6,
+      "sessions": 1897,
+      "avg_duration": 64.8,
       "engagement_rate": 22.5,
-      "key_events": 80,
+      "key_events": 79,
       "top_segments": [
-        "Meta Ads (IG/FB/AN): 1518 ses (49s, 11% eng)",
-        "Google Ads: 168 ses (1m 46s, 61% eng)",
-        "Directo: 126 ses (44s, 67% eng)"
+        "Meta Ads (IG/FB/AN): 1507 ses (48s, 11% eng)",
+        "Google Ads: 166 ses (1m 42s, 61% eng)",
+        "Directo: 125 ses (42s, 66% eng)"
       ]
     },
     {
       "province": "Santa Fe",
-      "sessions": 1058,
-      "avg_duration": 106.1,
-      "engagement_rate": 18.5,
+      "sessions": 1049,
+      "avg_duration": 106.0,
+      "engagement_rate": 18.4,
       "key_events": 1,
       "top_segments": [
-        "Meta Ads (IG/FB/AN): 1008 ses (1m 49s, 16% eng)",
-        "Google Ads: 50 ses (56s, 74% eng)"
+        "Meta Ads (IG/FB/AN): 1001 ses (1m 48s, 16% eng)",
+        "Google Ads: 48 ses (59s, 77% eng)"
       ]
     },
     {
       "province": "Cordoba",
-      "sessions": 1020,
-      "avg_duration": 55.2,
-      "engagement_rate": 14.9,
+      "sessions": 1014,
+      "avg_duration": 54.1,
+      "engagement_rate": 14.8,
       "key_events": 0,
       "top_segments": [
-        "Meta Ads (IG/FB/AN): 940 ses (53s, 11% eng)",
-        "Google Ads: 80 ses (1m 27s, 62% eng)"
+        "Meta Ads (IG/FB/AN): 933 ses (53s, 11% eng)",
+        "Google Ads: 81 ses (1m 10s, 62% eng)"
       ]
     },
     {
       "province": "Mendoza",
-      "sessions": 314,
-      "avg_duration": 148.1,
+      "sessions": 313,
+      "avg_duration": 148.5,
       "engagement_rate": 20.1,
       "key_events": 0,
       "top_segments": [
-        "Meta Ads (IG/FB/AN): 314 ses (2m 28s, 20% eng)"
+        "Meta Ads (IG/FB/AN): 313 ses (2m 29s, 20% eng)"
       ]
     },
     {
       "province": "Tucuman",
-      "sessions": 280,
-      "avg_duration": 99.8,
+      "sessions": 279,
+      "avg_duration": 100.2,
       "engagement_rate": 18.6,
       "key_events": 0,
       "top_segments": [
-        "Meta Ads (IG/FB/AN): 280 ses (1m 40s, 19% eng)"
+        "Meta Ads (IG/FB/AN): 279 ses (1m 40s, 19% eng)"
       ]
     }
   ],
   "target_landings": {
     "Habilitaciones y Permisos": {
-      "users": 1429,
-      "sessions": 1456,
-      "avg_duration": 10.346480962225273,
-      "engagement_rate": 9.546703296703296,
-      "key_events": 1,
+      "users": 495,
+      "sessions": 508,
+      "avg_duration": 23.857335137795275,
+      "engagement_rate": 16.92913385826772,
+      "key_events": 2,
       "paths": [
-        "/habilitaciones-permisos (1426 u, 10s)",
-        "/portfolio-items/habilitaciones-y-permisos-ambientales-argentina (3 u, 2s)"
+        "/habilitaciones-permisos (494 u, 24s)",
+        "/portfolio-items/habilitaciones-y-permisos-ambientales-argentina (1 u, 0s)"
       ]
     },
     "Huella de Carbono": {
-      "users": 114,
-      "sessions": 118,
-      "avg_duration": 102.66628975423727,
-      "engagement_rate": 65.2542372881356,
-      "key_events": 3,
+      "users": 111,
+      "sessions": 115,
+      "avg_duration": 74.04815864347826,
+      "engagement_rate": 59.130434782608695,
+      "key_events": 0,
       "paths": [
-        "/huella-de-carbono (112 u, 1m 44s)",
+        "/huella-de-carbono (109 u, 1m 15s)",
         "/faq-items/que-es-exactamente-la-huella-de-carbono-y-por-que-deberia-importarle-a-mi-pyme (1 u, 0s)",
-        "/la-huella-de-carbono-en-la-industria-textil-argentina-una-oportunidad-para-ganar-nuevos-mercados-y-clientes (1 u, 0s)"
+        "/faq-items/ustedes-realizan-la-certificacion-o-validacion-de-la-huella-de-carbono (1 u, 0s)"
       ]
     },
     "Sustentabilidad": {
-      "users": 207,
-      "sessions": 222,
-      "avg_duration": 50.68714677927928,
-      "engagement_rate": 27.47747747747748,
-      "key_events": 3,
+      "users": 216,
+      "sessions": 232,
+      "avg_duration": 53.90163440948276,
+      "engagement_rate": 28.448275862068968,
+      "key_events": 4,
       "paths": [
-        "/sustentabilidad (200 u, 49s)",
-        "/la-sustentabilidad-en-la-industria-hotelera-un-compromiso-con-el-futuro (4 u, 2m 52s)",
-        "/portfolio-items/sustentabilidad-y-cambio-climatico (2 u, 2s)"
+        "/sustentabilidad (212 u, 53s)",
+        "/la-sustentabilidad-en-la-industria-hotelera-un-compromiso-con-el-futuro (2 u, 4m 19s)",
+        "/consultoria-en-sustentabilidad-avanzando-hacia-un-futuro-responsable (1 u, 0s)"
       ]
     }
   },
   "content_data": [
     {
-      "path": "/habilitaciones-permisos/",
-      "title": "Habilitaciones y Permisos | DHARTEC - Ingeniería Ambiental",
-      "users": 1427,
-      "sessions": 1459,
-      "avg_duration": 10.161606202878684,
-      "views": 1565,
-      "engagement_rate": 9.801233721727211
-    },
-    {
       "path": "/",
       "title": "Home | DHARTEC - Ingeniería Ambiental",
-      "users": 482,
-      "sessions": 508,
-      "avg_duration": 27.754947082677162,
-      "views": 558,
-      "engagement_rate": 22.440944881889763
+      "users": 580,
+      "sessions": 621,
+      "avg_duration": 32.597976933977456,
+      "views": 691,
+      "engagement_rate": 24.315619967793882
+    },
+    {
+      "path": "/habilitaciones-permisos/",
+      "title": "Habilitaciones y Permisos | DHARTEC - Ingeniería Ambiental",
+      "users": 495,
+      "sessions": 513,
+      "avg_duration": 22.724264046783627,
+      "views": 557,
+      "engagement_rate": 17.348927875243664
     },
     {
       "path": "/sustentabilidad/",
       "title": "Sustentabilidad y Certificaciones para Empresas | DHARTEC - Ingeniería Ambiental",
-      "users": 202,
-      "sessions": 219,
-      "avg_duration": 45.6406888584475,
-      "views": 243,
-      "engagement_rate": 27.397260273972602
+      "users": 216,
+      "sessions": 234,
+      "avg_duration": 45.17714385470086,
+      "views": 259,
+      "engagement_rate": 29.059829059829063
     },
     {
       "path": "/permisos/",
       "title": "Permisos Ambientales y Habilitaciones | DHARTEC - Ingeniería Ambiental",
-      "users": 162,
-      "sessions": 171,
-      "avg_duration": 13.825093976608187,
-      "views": 183,
-      "engagement_rate": 8.771929824561402
-    },
-    {
-      "path": "/huella-de-carbono/",
-      "title": "Huella de Carbono | DHARTEC - Ingeniería Ambiental",
-      "users": 113,
-      "sessions": 123,
-      "avg_duration": 92.01868117886178,
-      "views": 178,
-      "engagement_rate": 65.04065040650406
+      "users": 161,
+      "sessions": 167,
+      "avg_duration": 9.442250053892216,
+      "views": 177,
+      "engagement_rate": 10.179640718562874
     },
     {
       "path": "/aermod/",
       "title": "Modelado de Dispersión Atmosférica AERMOD | DHARTEC - Ingeniería Ambiental",
-      "users": 91,
-      "sessions": 100,
-      "avg_duration": 64.08205706,
-      "views": 112,
-      "engagement_rate": 30.0
+      "users": 115,
+      "sessions": 127,
+      "avg_duration": 70.17265177952756,
+      "views": 142,
+      "engagement_rate": 33.85826771653544
+    },
+    {
+      "path": "/huella-de-carbono/",
+      "title": "Huella de Carbono | DHARTEC - Ingeniería Ambiental",
+      "users": 110,
+      "sessions": 119,
+      "avg_duration": 66.64947738655462,
+      "views": 170,
+      "engagement_rate": 58.82352941176471
     },
     {
       "path": "/nosotros/",
       "title": "Nosotros | DHARTEC - Ingeniería Ambiental",
-      "users": 33,
-      "sessions": 38,
-      "avg_duration": 100.87711610526316,
-      "views": 56,
-      "engagement_rate": 55.26315789473685
+      "users": 38,
+      "sessions": 44,
+      "avg_duration": 121.648144,
+      "views": 64,
+      "engagement_rate": 68.18181818181817
+    },
+    {
+      "path": "/servicios/",
+      "title": "Servicios | DHARTEC - Ingeniería Ambiental",
+      "users": 27,
+      "sessions": 35,
+      "avg_duration": 132.0552426,
+      "views": 68,
+      "engagement_rate": 77.14285714285715
     },
     {
       "path": "/guia-de-residuos-patogenicos-en-caba-ley-154-como-tramitar-la-inscripcion-y-renovacion-ante-apra-sin-frenar-tu-operacion/",
       "title": "Guía de Residuos Patogénicos en CABA (Ley 154): Cómo Tramitar la Inscripción y Renovación ante APrA sin Frenar tu Operación | DHARTEC - Ingeniería Ambiental",
       "users": 21,
       "sessions": 25,
-      "avg_duration": 231.08233944,
-      "views": 25,
+      "avg_duration": 161.14706411999998,
+      "views": 24,
       "engagement_rate": 44.0
     },
     {
       "path": "/hablemos/",
       "title": "Hablemos | DHARTEC - Ingeniería Ambiental",
-      "users": 21,
-      "sessions": 26,
-      "avg_duration": 154.24903257692307,
-      "views": 35,
-      "engagement_rate": 92.3076923076923
-    },
-    {
-      "path": "/servicios/",
-      "title": "Servicios | DHARTEC - Ingeniería Ambiental",
-      "users": 19,
-      "sessions": 27,
-      "avg_duration": 162.36415962962963,
-      "views": 60,
-      "engagement_rate": 66.66666666666666
+      "users": 20,
+      "sessions": 30,
+      "avg_duration": 92.76593396666667,
+      "views": 37,
+      "engagement_rate": 93.33333333333333
     },
     {
       "path": "/faq/",
       "title": "FAQ | DHARTEC - Ingeniería Ambiental",
-      "users": 16,
-      "sessions": 17,
-      "avg_duration": 20.56359917647059,
-      "views": 16,
-      "engagement_rate": 29.411764705882355
-    },
-    {
-      "path": "/articulos/",
-      "title": "Artículos | DHARTEC - Ingeniería Ambiental",
-      "users": 9,
-      "sessions": 11,
-      "avg_duration": 10.123749363636364,
-      "views": 12,
-      "engagement_rate": 63.63636363636363
+      "users": 15,
+      "sessions": 16,
+      "avg_duration": 21.5051941875,
+      "views": 15,
+      "engagement_rate": 31.25
     },
     {
       "path": "/empresa-b/",
       "title": "Empresa B | DHARTEC - Ingeniería Ambiental",
-      "users": 9,
-      "sessions": 11,
-      "avg_duration": 12.077517,
-      "views": 19,
-      "engagement_rate": 72.72727272727273
+      "users": 14,
+      "sessions": 16,
+      "avg_duration": 22.57005225,
+      "views": 24,
+      "engagement_rate": 87.5
+    },
+    {
+      "path": "/articulos/",
+      "title": "Artículos | DHARTEC - Ingeniería Ambiental",
+      "users": 10,
+      "sessions": 13,
+      "avg_duration": 10.014915153846154,
+      "views": 13,
+      "engagement_rate": 76.92307692307693
     },
     {
       "path": "/portfolio-items/actualizacion-legislativa-en-seguridad-e-higiene/",
@@ -2509,76 +2559,76 @@
       "engagement_rate": 36.36363636363637
     },
     {
+      "path": "/como-hacer-la-declaracion-jurada-de-efluentes-gaseosos/",
+      "title": "Como hacer la Declaración Jurada de efluentes gaseosos | DHARTEC - Ingeniería Ambiental",
+      "users": 8,
+      "sessions": 11,
+      "avg_duration": 40.10595245454545,
+      "views": 9,
+      "engagement_rate": 45.45454545454545
+    },
+    {
       "path": "/efluentes-gaseosos-en-buenos-aires-guia-2025-de-dispersion-y-normativa/",
       "title": "Efluentes Gaseosos en Buenos Aires: Guía 2025 de Dispersión y Normativa | DHARTEC - Ingeniería Ambiental",
-      "users": 7,
+      "users": 8,
       "sessions": 9,
-      "avg_duration": 217.74615311111108,
-      "views": 8,
-      "engagement_rate": 66.66666666666666
+      "avg_duration": 222.6118351111111,
+      "views": 9,
+      "engagement_rate": 77.77777777777779
+    },
+    {
+      "path": "/tasa-ambiental-anual-2025-guia-completa-para-generadores-de-residuos-peligrosos/",
+      "title": "Tasa Ambiental Anual 2025: Guía Completa para Generadores de Residuos Peligrosos | DHARTEC - Ingeniería Ambiental",
+      "users": 8,
+      "sessions": 8,
+      "avg_duration": 127.449525375,
+      "views": 9,
+      "engagement_rate": 62.5
     },
     {
       "path": "/que-es-una-auditoria-ambiental-de-cumplimiento-legal/",
       "title": "Que es una auditoria ambiental de cumplimiento legal | DHARTEC - Ingeniería Ambiental",
       "users": 7,
       "sessions": 7,
-      "avg_duration": 1.0215174285714286,
+      "avg_duration": 4.252340857142857,
       "views": 7,
-      "engagement_rate": 0.0
-    },
-    {
-      "path": "/como-hacer-la-declaracion-jurada-de-efluentes-gaseosos/",
-      "title": "Como hacer la Declaración Jurada de efluentes gaseosos | DHARTEC - Ingeniería Ambiental",
-      "users": 6,
-      "sessions": 9,
-      "avg_duration": 48.48945477777778,
-      "views": 7,
-      "engagement_rate": 55.55555555555556
+      "engagement_rate": 14.285714285714285
     },
     {
       "path": "/portfolio-items/habilitaciones-y-permisos-ambientales-argentina/",
       "title": "Habilitaciones y permisos ambientales (Argentina) | DHARTEC - Ingeniería Ambiental",
-      "users": 6,
-      "sessions": 7,
-      "avg_duration": 14.02325357142857,
-      "views": 9,
-      "engagement_rate": 57.14285714285714
+      "users": 5,
+      "sessions": 6,
+      "avg_duration": 39.662592,
+      "views": 8,
+      "engagement_rate": 83.33333333333334
+    },
+    {
+      "path": "/faq-items/hacen-reuniones-de-seguimiento-de-la-gestion-con-el-cliente/",
+      "title": "¿Hacen reuniones de seguimiento de la gestión con el cliente? | DHARTEC - Ingeniería Ambiental",
+      "users": 4,
+      "sessions": 4,
+      "avg_duration": 0.0,
+      "views": 4,
+      "engagement_rate": 0.0
     },
     {
       "path": "/portfolio-items/sustentabilidad-y-cambio-climatico/",
       "title": "Sustentabilidad y Cambio Climático | DHARTEC - Ingeniería Ambiental",
-      "users": 6,
-      "sessions": 6,
-      "avg_duration": 148.16002516666666,
-      "views": 10,
-      "engagement_rate": 66.66666666666666
-    },
-    {
-      "path": "/tasa-ambiental-anual-2025-guia-completa-para-generadores-de-residuos-peligrosos/",
-      "title": "Tasa Ambiental Anual 2025: Guía Completa para Generadores de Residuos Peligrosos | DHARTEC - Ingeniería Ambiental",
-      "users": 6,
-      "sessions": 6,
-      "avg_duration": 36.0801265,
-      "views": 6,
-      "engagement_rate": 66.66666666666666
-    },
-    {
-      "path": "/la-sustentabilidad-en-la-industria-hotelera-un-compromiso-con-el-futuro/",
-      "title": "La Sustentabilidad en la Industria Hotelera: Un Compromiso con el Futuro | DHARTEC - Ingeniería Ambiental",
       "users": 4,
       "sessions": 4,
-      "avg_duration": 172.16932425,
-      "views": 5,
-      "engagement_rate": 75.0
+      "avg_duration": 221.46043075,
+      "views": 8,
+      "engagement_rate": 100.0
     },
     {
       "path": "/acta-de-inspeccion-ambiental-en-planta-que-hacer-y-que-no-en-las-primeras-72-horas/",
       "title": "Acta de Inspección Ambiental en Planta: Qué Hacer (y Qué No) en las Primeras 72 Horas | DHARTEC - Ingeniería Ambiental",
       "users": 3,
       "sessions": 4,
-      "avg_duration": 4.593119,
+      "avg_duration": 3.7726485,
       "views": 4,
-      "engagement_rate": 50.0
+      "engagement_rate": 75.0
     },
     {
       "path": "/gracias-por-tu-envio/",
@@ -2590,26 +2640,26 @@
       "engagement_rate": 100.0
     },
     {
-      "path": "/portfolio-items/seguridad-e-higiene-en-el-trabajo/",
-      "title": "Seguridad e higiene en el trabajo | DHARTEC - Ingeniería Ambiental",
+      "path": "/procedimiento-para-ingreso-de-residuos-de-otra-jurisdiccion/",
+      "title": "Procedimiento para ingreso de residuos de otra jurisdicción | DHARTEC - Ingeniería Ambiental",
       "users": 3,
       "sessions": 3,
-      "avg_duration": 39.61158066666667,
-      "views": 5,
-      "engagement_rate": 33.33333333333333
+      "avg_duration": 0.0,
+      "views": 3,
+      "engagement_rate": 0.0
     },
     {
-      "path": "/declaracion-jurada-de-efluentes-liquidos/",
-      "title": "Declaración jurada de efluentes líquidos | DHARTEC - Ingeniería Ambiental",
+      "path": "/como-hacer-una-declaracion-jurada-de-residuos-especiales/",
+      "title": "Como hacer una declaración jurada de residuos especiales | DHARTEC - Ingeniería Ambiental",
       "users": 2,
       "sessions": 2,
-      "avg_duration": 854.363254,
-      "views": 3,
+      "avg_duration": 84.7633305,
+      "views": 2,
       "engagement_rate": 100.0
     }
   ],
-  "gemini_insights_html": "<b>💰 1. Publicidad en Google: Por qué no aparecemos más y dónde se va la plata</b><br>• <i>El presupuesto no es el problema:</i> En la campaña principal de Habilitaciones tenemos dinero de sobra (solo perdemos un 0.8% de apariciones por falta de plata). Sin embargo, <b>en más de 6 de cada 10 búsquedas (66.7%) quedamos afuera de la pantalla</b> porque Google le pone notas bajísimas a nuestra página web (calificaciones de apenas 1 a 3 sobre 10 en términos clave como 'gestión ambiental' e 'informe de impacto ambiental'). La solución es directa: debemos agregar estas frases exactas en los títulos visibles de la página /habilitaciones-permisos/ para que Google reconozca el contenido y dupliquemos nuestra presencia sin poner un solo peso más.<br>• <i>Dónde rinde el dinero y dónde se desperdicia:</i> Quienes buscan términos concretos de contratación como 'gestoría medioambiental' o 'consultor ambiental' se quedan leyendo entre 6 y 8 minutos en nuestro sitio. En cambio, búsquedas generales como 'reducir la huella de carbono' apenas retienen 58 segundos. Además, al salir en los llamados 'Partners de búsqueda' (sitios secundarios asociados a Google), las visitas se escapan a los 6 segundos.<br>• <i>Indicación concreta:</i> Entrar a la configuración de Google Ads y <b>destildar la casilla 'Partners de búsqueda'</b>, concentrando ese dinero en aumentar la visibilidad para las búsquedas comerciales de gestoría y consultoría ambiental.<br><br><b>🚨 2. Formulario de Contacto, Celulares vs. Computadoras e Instagram</b><br>• <i>El espejismo del formulario (/hablemos/):</i> El sistema muestra 143 supuestas consultas recibidas, pero este dato es falso: está configurado para contar una consulta cada vez que alguien simplemente abre la página, aunque cierre la pestaña de inmediato sin escribir nada. Por si fuera poco, el 55% de los visitantes que llegan allí pierden el rastro de qué anuncio los trajo originalmente. Se debe indicar al programador que la consulta se registre <b>únicamente cuando la persona presiona el botón 'Enviar formulario'</b>.<br>• <i>Desbalance entre computadoras y celulares:</i> En Google Ads, los profesionales que buscan desde una computadora de oficina permanecen más de 3 minutos leyendo y generan los contactos comerciales; sin embargo, estamos gastando el doble de presupuesto en celulares, donde la permanencia es de apenas 1 minuto y 17 segundos sin generar consultas. En Instagram el panorama es aún más crítico: se registraron 3.381 visitas que duraron tan solo 2 segundos, lo que evidencia toques accidentales con el dedo en la pantalla.<br>• <i>Indicación concreta:</i> Reducir la puja de dinero en celulares para que los anuncios se muestren prioritariamente en computadoras de escritorio en horario laboral, y pausar o replantear de raíz la pauta en Instagram.<br><br><b>🗺️ 3. Provincias y Servicios que más rinden</b><br>• <i>Regiones con alto potencial:</i> Si bien la Provincia de Buenos Aires y CABA concentran el grueso del volumen y la demanda inmediata de trámites y habilitaciones, provincias industriales como Mendoza (con lecturas promedio de casi 3 minutos y picos de 5m 45s) y Santa Fe (con más de 2 minutos de atención) demuestran un interés técnico genuino y desatendido.<br>• <i>Indicación concreta:</i> En la página de habilitaciones y permisos, destacar explícitamente la cobertura y adecuación a normativas ambientales de PBA, CABA, Santa Fe y Mendoza. Asimismo, se deben incorporar botones de contacto directo hacia /hablemos/ dentro de las guías y artículos más leídos (como los de residuos patogénicos y sustentabilidad), para capturar a los lectores interesados antes de que abandonen la página.",
-  "gemini_memory_html": "<b>Estado general de las mejoras:</b><br>Actualmente no hay tareas marcadas como completadas y tenemos <b>7 acciones prioritarias pendientes</b> en carpeta.<br>Implementar estas tareas resolverá de inmediato la pérdida de clientes: evitaremos que Google nos bloquee por la calidad de la web, dejaremos de malgastar dinero en clics accidentales de celulares e Instagram, y podremos medir con exactitud cuántos presupuestos reales ingresan mes a mes.",
+  "gemini_insights_html": "<b>💰 1. Publicidad en Google: Por qué no aparecemos más y dónde se va la plata</b><br>En la campaña principal de Habilitaciones tenemos presupuesto de sobra para cubrir la demanda (prácticamente no perdemos apariciones por falta de fondos, con apenas 0.8% de pérdida presupuestaria). Sin embargo, en 6 de cada 10 búsquedas de empresas (66.7%) quedamos afuera de la pantalla porque Google le pone notas bajísimas a nuestra página web (calificaciones de 1 a 3 sobre 10 en términos clave como 'gestión ambiental' e 'informe de impacto ambiental'). La solución concreta es sumar esos términos exactos en los títulos y textos visibles de la página <i>/habilitaciones-permisos/</i>; con ese solo cambio podemos duplicar las apariciones manteniendo el mismo gasto.<br>Por otra parte, vemos un contraste enorme en el interés: quienes buscan 'gestoría medioambiental' o 'consultor ambiental' se quedan leyendo entre 6 y 8 minutos, mientras que términos muy amplios como 'reducir la huella de carbono' apenas retienen 58 segundos. Además, cuando los anuncios se muestran en sitios secundarios fuera del buscador ('Partners de búsqueda'), las visitas duran apenas 6 segundos. La indicación directa es destildar 'Partners de búsqueda' en Google Ads y reasignar esa plata a las búsquedas de consultoría y gestoría ambiental donde hay intención comercial real.<br><br><b>🚨 2. Formulario de Contacto, Celulares vs. Computadoras e Instagram</b><br>Hoy las estadísticas muestran 143 consultas recibidas en <i>/hablemos/</i>, pero ese número es una ilusión técnica: el contador está mal configurado y registra una 'consulta' simplemente porque alguien abrió la página de contacto, aunque no haya escrito ni enviado nada. Encima, el 55% de esas personas pierden el rastro de qué anuncio las trajo al entrar allí. La indicación para el programador web es clara y rápida: registrar la consulta únicamente cuando el usuario hace clic efectivo en el botón 'Enviar formulario'.<br>Respecto a los dispositivos, en Google Ads las personas que ingresan desde una computadora de escritorio leen más de 3 minutos y son las que efectivamente cierran consultas de negocio. A pesar de eso, el sistema se gasta casi el doble de presupuesto en celulares, donde la permanencia cae a 1 minuto con 17 segundos sin generar pedidos concretos. Peor aún, desde Instagram ingresaron más de 3.300 visitas que rebotaron a los 2 segundos (toques accidentales en la pantalla). Conviene reducir fuertemente la puja en celulares para enfocar el presupuesto en computadoras de oficina en horario laboral y pausar las campañas de Instagram que solo traen clics por error.<br><br><b>🗺️ 3. Provincias y Servicios que más rinden</b><br>Si bien Buenos Aires y la Ciudad de Buenos Aires concentran el grueso del volumen y las consultas inmediatas de habilitaciones, los datos muestran un interés profundo en plazas industriales clave del interior: en Mendoza el tiempo de permanencia promedia casi 3 minutos (con picos de hasta 5m 45s) y en Santa Fe supera cómodamente los 2 minutos de lectura.<br>Para capitalizar este tráfico de alto valor, debemos asegurar que la página de habilitaciones mencione de manera explícita la cobertura de normativas provinciales de Buenos Aires, CABA, Santa Fe y Mendoza. Asimismo, los artículos informativos sobre gestión de residuos patogénicos y sustentabilidad retienen a los lectores durante varios minutos; agregar botones directos hacia <i>/hablemos/</i> dentro de esas lecturas transformará lectores interesados en presupuestos concretos.",
+  "gemini_memory_html": "<b>Estado general de tareas:</b> Actualmente tenemos <b>7 acciones pendientes</b> de ejecución y ninguna completada en este ciclo.<br>Resolver la medición del formulario de contacto y ajustar los títulos de la web para Google son las dos prioridades urgentes: esto permitirá duplicar la cantidad de interesados reales que ven nuestros anuncios de habilitaciones sin necesidad de gastar un peso adicional en pauta publicitaria.",
   "memory_actions": [
     {
       "id": "ACT-001",
